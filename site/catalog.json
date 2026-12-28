@@ -1,11 +1,11 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "updated": "2026-12-28",
   "sourceIndexUrl": "https://instabids.ai/us/calculators/data.json",
   "registryUrl": "https://instabids.ai/us/r/registry.json",
   "embedScriptUrl": "https://instabids.ai/us/embed/w.js",
   "embedIframeBase": "https://instabids.ai/us/embed/calculators",
-  "calculatorCount": 217,
+  "calculatorCount": 221,
   "categoryCount": 11,
   "categories": [
     "Concrete, Masonry & Paving",
@@ -25,7 +25,7 @@
       "name": "home-calculator",
       "type": "registry:component",
       "title": "Home Project Calculator",
-      "description": "Zero-dependency, cookie-free React + Tailwind component for embedding any of the 217 live InstaBids home-project calculators with attribution off by default.",
+      "description": "Zero-dependency, cookie-free React + Tailwind component for embedding any of the 221 live InstaBids home-project calculators with attribution off by default.",
       "registryUrl": "https://instabids.ai/us/r/home-calculator.json",
       "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/home-calculator.json"
     },
@@ -2279,6 +2279,46 @@
       "subCategory": "Decks, Fences & Yard",
       "primaryStandard": "ISA / ANSI Z133",
       "url": "https://instabids.ai/us/calculators/stump-grinding-mulch-volume-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "asbestos-abatement-containment-sizing",
+      "name": "Asbestos Containment",
+      "title": "Asbestos Containment Calculator (OSHA 1926.1101)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC & Air Quality",
+      "primaryStandard": "EPA NESHAP / OSHA 1926.1101",
+      "url": "https://instabids.ai/us/calculators/asbestos-abatement-containment-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "septic-to-sewer-conversion-sizing",
+      "name": "Septic to Sewer Sizing",
+      "title": "Septic to Sewer Sizing Calculator (IPC 704)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "IPC 704 / EPA",
+      "url": "https://instabids.ai/us/calculators/septic-to-sewer-conversion-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "second-story-addition-framing-sizing",
+      "name": "Second-Story Addition",
+      "title": "Second-Story Addition Calculator (IRC R502)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing & Additions",
+      "primaryStandard": "IRC R502 / R602",
+      "url": "https://instabids.ai/us/calculators/second-story-addition-framing-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "lead-paint-rrp-containment-sizing",
+      "name": "Lead Paint RRP Sizing",
+      "title": "Lead Paint RRP Sizing Calculator (40 CFR 745)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Paint & Interior",
+      "primaryStandard": "EPA 40 CFR 745",
+      "url": "https://instabids.ai/us/calculators/lead-paint-rrp-containment-sizing",
       "shadcnItem": ""
     }
   ]

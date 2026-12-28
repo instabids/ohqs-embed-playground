@@ -1,9 +1,9 @@
 # OHQS Embed & shadcn/ui Snippet Playground
 
-Zero-dependency, cookie-free interactive embed generator and **shadcn/ui** CLI snippet studio for all **217+ live U.S. home-project sizing calculators** and **11 installable `shadcn/ui` registry items** maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
+Zero-dependency, cookie-free interactive embed generator and **shadcn/ui** CLI snippet studio for all **221+ live U.S. home-project sizing calculators** and **11 installable `shadcn/ui` registry items** maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
 - **Live Interactive Studio (GitHub Pages):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
-- **Live Calculator Catalog JSON:** [`instabids.ai/us/calculators/data.json`](https://instabids.ai/us/calculators/data.json) (`217` live calculators across `11` category sub-hubs)
+- **Live Calculator Catalog JSON:** [`instabids.ai/us/calculators/data.json`](https://instabids.ai/us/calculators/data.json) (`221` live calculators across `11` category sub-hubs)
 - **Live shadcn/ui Registry:** [`instabids.ai/us/r/registry.json`](https://instabids.ai/us/r/registry.json) (`11` CLI-installable items)
 
 ## Supported 1-Click Copy Targets

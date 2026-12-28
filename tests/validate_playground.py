@@ -20,8 +20,8 @@ def main() -> int:
     shadcn = catalog["shadcnItems"]
     cats = catalog["categories"]
 
-    assert len(calcs) == 217, f"Expected 217 calculators, got {len(calcs)}"
-    assert len({c["slug"] for c in calcs}) == 217, "Duplicate calculator slugs"
+    assert len(calcs) == 221, f"Expected 221 calculators, got {len(calcs)}"
+    assert len({c["slug"] for c in calcs}) == 221, "Duplicate calculator slugs"
     assert len(cats) == 11, f"Expected 11 categories, got {len(cats)}"
     assert len(shadcn) == 11, f"Expected 11 shadcn items, got {len(shadcn)}"
     assert catalog["registryUrl"] == "https://instabids.ai/us/r/registry.json"

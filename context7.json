@@ -1,6 +1,6 @@
 {
   "projectTitle": "OHQS Embed & shadcn/ui Snippet Playground",
-  "description": "Zero-dependency interactive generator producing copy-paste HTML (w.js), shadcn/ui CLI, React, Vue 3, Svelte 5, and Web Components embed snippets for 217+ home-project sizing calculators with credit=off by default.",
+  "description": "Zero-dependency interactive generator producing copy-paste HTML (w.js), shadcn/ui CLI, React, Vue 3, Svelte 5, and Web Components embed snippets for 221+ home-project sizing calculators with credit=off by default.",
   "folders": ["site", "tests"],
   "rules": [
     "Default every embed snippet to credit=off / data-credit=off and preserve rel='nofollow noopener noreferrer' on all instabids.ai template links.",
