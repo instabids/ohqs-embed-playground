@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-embed-playground 301-embed catalog.json, index.html, zero-innerHTML, attribution defaults, and link hygiene."""
+"""Validate ohqs-embed-playground 305-embed catalog.json, index.html, zero-innerHTML, attribution defaults, and link hygiene."""
 import json
 import re
 import sys
@@ -22,10 +22,10 @@ def main() -> int:
     calcs = [x for x in items if x["kind"] == "calculator"]
     refs = [x for x in items if x["kind"] == "reference_widget"]
 
-    assert len(items) == 301, f"Expected 301 live embeds, got {len(items)}"
-    assert len(calcs) == 225, f"Expected 225 calculators, got {len(calcs)}"
+    assert len(items) == 305, f"Expected 305 live embeds, got {len(items)}"
+    assert len(calcs) == 229, f"Expected 229 calculators, got {len(calcs)}"
     assert len(refs) == 76, f"Expected 76 reference widgets, got {len(refs)}"
-    assert len({x["slug"] for x in items}) == 301, "Duplicate embed slugs"
+    assert len({x["slug"] for x in items}) == 305, "Duplicate embed slugs"
     assert len(shadcn) == 11, f"Expected 11 shadcn items, got {len(shadcn)}"
     shadcn_names = {s["name"] for s in shadcn}
     dedicated_names = {n for n in shadcn_names if n.endswith("-calculator") and n != "home-calculator"}

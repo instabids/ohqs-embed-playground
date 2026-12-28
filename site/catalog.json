@@ -1,13 +1,14 @@
 {
-  "schemaVersion": "1.2.0",
-  "manifestSha": "89623d0bc7de1f7f",
-  "generatedUtc": "2026-12-28T11:35:17Z",
+  "schemaVersion": "1.3.0",
+  "manifestSha": "22635575d66c3768",
+  "liveReleaseSha": "54da390e7a372d02693ba5276772717faae93c50",
+  "generatedUtc": "2026-12-28T12:41:54Z",
   "registryUrl": "https://instabids.ai/us/r/registry.json",
   "embedScriptUrl": "https://instabids.ai/us/embed/w.js",
   "oembedEndpoint": "https://instabids.ai/us/oembed",
   "counts": {
-    "total": 301,
-    "calculators": 225,
+    "total": 305,
+    "calculators": 229,
     "referenceWidgets": 76,
     "shadcnItems": 11
   },
@@ -40,7 +41,7 @@
       "name": "home-calculator",
       "type": "registry:component",
       "title": "Home Project Calculator",
-      "description": "Zero-dependency, cookie-free React + Tailwind component for embedding any of the 225 live InstaBids home-project calculators with attribution off by default.",
+      "description": "Zero-dependency, cookie-free React + Tailwind component for embedding any of the 229 live InstaBids home-project calculators with attribution off by default.",
       "registryUrl": "https://instabids.ai/us/r/home-calculator.json",
       "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/home-calculator.json"
     },
@@ -697,6 +698,16 @@
       "shadcnItem": ""
     },
     {
+      "slug": "eifs-stucco-remediation-sizing",
+      "kind": "calculator",
+      "title": "EIFS Stucco Remediation Calculator (IRC R703)",
+      "category": "Siding & Exterior",
+      "trade": "painting",
+      "embedUrl": "https://instabids.ai/us/embed/calculators/eifs-stucco-remediation-sizing",
+      "canonicalUrl": "https://instabids.ai/us/calculators/eifs-stucco-remediation-sizing",
+      "shadcnItem": ""
+    },
+    {
       "slug": "electrical-panel-load",
       "kind": "calculator",
       "title": "Electrical Panel Load Calculator (NEC 220.82 Amps)",
@@ -784,6 +795,16 @@
       "trade": "general",
       "embedUrl": "https://instabids.ai/us/embed/calculators/fiber-cement-siding",
       "canonicalUrl": "https://instabids.ai/us/calculators/fiber-cement-siding",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "fire-smoke-deodorization-sizing",
+      "kind": "calculator",
+      "title": "Fire & Smoke Deodorization Sizing (IICRC S700)",
+      "category": "HVAC & Air Quality",
+      "trade": "hvac",
+      "embedUrl": "https://instabids.ai/us/embed/calculators/fire-smoke-deodorization-sizing",
+      "canonicalUrl": "https://instabids.ai/us/calculators/fire-smoke-deodorization-sizing",
       "shadcnItem": ""
     },
     {
@@ -1174,6 +1195,16 @@
       "trade": "general",
       "embedUrl": "https://instabids.ai/us/embed/calculators/impact-window-wind-load-sizing",
       "canonicalUrl": "https://instabids.ai/us/calculators/impact-window-wind-load-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "interior-demolition-debris-sizing",
+      "kind": "calculator",
+      "title": "Interior Demolition Debris Sizing (EPA C&D)",
+      "category": "Framing, Carpentry & Remodeling",
+      "trade": "carpentry",
+      "embedUrl": "https://instabids.ai/us/embed/calculators/interior-demolition-debris-sizing",
+      "canonicalUrl": "https://instabids.ai/us/calculators/interior-demolition-debris-sizing",
       "shadcnItem": ""
     },
     {
@@ -1824,6 +1855,16 @@
       "trade": "roofing",
       "embedUrl": "https://instabids.ai/us/embed/calculators/skylight-daylight-sizing",
       "canonicalUrl": "https://instabids.ai/us/calculators/skylight-daylight-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "slab-leak-reroute-pipe-sizing",
+      "kind": "calculator",
+      "title": "Slab Leak Pipe Reroute Calculator (IPC 604)",
+      "category": "Plumbing & Water",
+      "trade": "plumbing",
+      "embedUrl": "https://instabids.ai/us/embed/calculators/slab-leak-reroute-pipe-sizing",
+      "canonicalUrl": "https://instabids.ai/us/calculators/slab-leak-reroute-pipe-sizing",
       "shadcnItem": ""
     },
     {
