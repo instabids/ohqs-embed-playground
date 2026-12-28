@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>OHQS Embed &amp; shadcn/ui Snippet Playground — 221+ Home-Project Calculators</title>
+    <title>OHQS Embed &amp; shadcn/ui Snippet Playground — 301 Live Home-Project Embeds</title>
     <meta
       name="description"
-      content="Zero-dependency, zero-cookie interactive embed and shadcn/ui CLI snippet generator for 221+ live U.S. home-project sizing calculators across HTML (w.js), shadcn/ui, React, Vue 3, Svelte 5, and Web Components."
+      content="Zero-dependency, zero-cookie interactive embed and shadcn/ui CLI snippet generator for 301 live U.S. home-project embeds (225 sizing calculators + 76 reference widgets) across HTML (w.js), shadcn/ui, React, Vue 3, Svelte 5, and Web Components."
     />
     <style>
       :root {
@@ -53,7 +53,7 @@
       header p {
         margin: 0;
         color: #cbd5e1;
-        max-width: 78ch;
+        max-width: 80ch;
         font-size: 0.96rem;
       }
       .header-links {
@@ -103,14 +103,12 @@
       }
       .layout {
         display: grid;
-        grid-template-columns: minmax(290px, 360px) 1fr;
+        grid-template-columns: minmax(300px, 380px) 1fr;
         gap: 1.15rem;
         align-items: start;
       }
       @media (max-width: 900px) {
-        .layout {
-          grid-template-columns: 1fr;
-        }
+        .layout { grid-template-columns: 1fr; }
       }
       .panel {
         background: var(--surface);
@@ -118,28 +116,31 @@
         border-radius: 14px;
         padding: 1.1rem;
       }
-      .search {
+      .search, select.filter-select {
         width: 100%;
-        padding: 0.55rem 0.75rem;
+        padding: 0.5rem 0.72rem;
         border: 1px solid #cbd5e1;
         border-radius: 8px;
-        font-size: 0.92rem;
+        font-size: 0.88rem;
+        margin-bottom: 0.55rem;
+        background: #fff;
+        color: var(--ink);
       }
       .pills {
         display: flex;
         flex-wrap: wrap;
         gap: 0.35rem;
-        margin: 0.7rem 0;
+        margin-bottom: 0.65rem;
       }
       .pill {
         border: 1px solid #cbd5e1;
         background: #fff;
         color: #334155;
         border-radius: 999px;
-        padding: 0.25rem 0.65rem;
-        font-size: 0.76rem;
+        padding: 0.28rem 0.65rem;
+        font-size: 0.77rem;
+        font-weight: 600;
         cursor: pointer;
-        font-weight: 500;
       }
       .pill.active {
         background: var(--accent);
@@ -149,72 +150,64 @@
       .calc-list {
         max-height: 540px;
         overflow-y: auto;
-        border: 1px solid var(--border);
-        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        padding-right: 0.2rem;
       }
       .calc-item {
-        width: 100%;
         text-align: left;
-        border: 0;
-        border-bottom: 1px solid var(--border);
-        background: #fff;
-        padding: 0.65rem 0.8rem;
-        cursor: pointer;
-        display: block;
-      }
-      .calc-item:last-child {
-        border-bottom: 0;
-      }
-      .calc-item:hover {
+        border: 1px solid var(--border);
         background: #f8fafc;
+        border-radius: 9px;
+        padding: 0.55rem 0.72rem;
+        cursor: pointer;
+        color: var(--ink);
+        display: flex;
+        flex-direction: column;
+        gap: 0.12rem;
       }
       .calc-item.active {
         background: var(--accent-soft);
-        border-left: 3px solid var(--accent);
+        border-color: var(--accent);
       }
       .calc-item strong {
-        display: block;
-        font-size: 0.9rem;
-        color: var(--ink);
+        font-size: 0.86rem;
       }
       .calc-item small {
+        font-size: 0.75rem;
         color: var(--muted);
-        font-size: 0.78rem;
       }
       .badge {
         display: inline-block;
-        background: #e2e8f0;
-        color: #1e293b;
-        border-radius: 6px;
-        padding: 0.1rem 0.45rem;
-        font-size: 0.72rem;
-        font-weight: 600;
+        padding: 0.08rem 0.4rem;
+        border-radius: 999px;
+        font-size: 0.68rem;
+        font-weight: 700;
         margin-left: 0.35rem;
+        vertical-align: middle;
       }
       .badge.shadcn {
-        background: #ccfbf1;
-        color: #115e59;
+        background: #dbeafe;
+        color: #1e40af;
+      }
+      .badge.ref {
+        background: #ede9fe;
+        color: #5b21b6;
       }
       .controls-row {
         display: flex;
         flex-wrap: wrap;
         gap: 0.75rem;
         align-items: center;
-        margin: 0.75rem 0 1rem;
-      }
-      .controls-row label {
+        margin: 0.85rem 0;
         font-size: 0.84rem;
-        color: var(--muted);
-        display: inline-flex;
-        align-items: center;
-        gap: 0.35rem;
       }
-      .controls-row select,
-      .controls-row input[type="number"] {
-        padding: 0.35rem 0.55rem;
+      .controls-row select, .controls-row input[type="number"] {
+        padding: 0.32rem 0.55rem;
         border: 1px solid #cbd5e1;
         border-radius: 6px;
-        font-size: 0.86rem;
+        font-size: 0.84rem;
       }
       .tabs {
         display: flex;
@@ -236,9 +229,6 @@
         background: #0f172a;
         border-color: #0f172a;
         color: #fff;
-      }
-      .code-box {
-        position: relative;
       }
       pre {
         margin: 0;
@@ -326,21 +316,19 @@
         font-size: 0.84rem;
         color: var(--muted);
       }
-      footer a {
-        color: var(--accent);
-      }
+      footer a { color: var(--accent); }
     </style>
   </head>
   <body>
     <header>
       <div class="wrap">
-        <p class="eyebrow">InstaBids Labs, Inc. · Zero-Cookie Embed &amp; Registry Studio</p>
+        <p class="eyebrow">InstaBids Labs, Inc. · Zero-Cookie Embed &amp; Registry Studio (v1.2.0)</p>
         <h1>OHQS Embed &amp; shadcn/ui Snippet Playground</h1>
         <p>
-          Search all <strong>221+ live U.S. home-project sizing calculators</strong> and <strong>11 live shadcn/ui registry items</strong>, preview the keyless sandboxed widget, and copy ready-to-paste snippets for HTML (<code>w.js</code>), shadcn CLI, React, Vue 3, Svelte 5, and Web Components — with <code>credit="off"</code> by default and zero invented dollar prices.
+          Search all <strong>301 live U.S. home-project embeds</strong> (<strong>225 sizing calculators</strong> + <strong>76 reference widgets</strong>) and <strong>11 live shadcn/ui registry items</strong>, preview the keyless sandboxed widget, and copy ready-to-paste snippets for HTML (<code>w.js</code>), shadcn CLI, React, Vue 3, Svelte 5, and Web Components — with <code>credit="off"</code> by default and zero invented dollar prices.
         </p>
         <div class="header-links">
-          <a class="primary" href="https://instabids.ai/us/calculators" rel="nofollow noopener noreferrer">Live Calculator Directory (221+)</a>
+          <a class="primary" href="https://instabids.ai/us/calculators" rel="nofollow noopener noreferrer">Live Calculator Directory (225+)</a>
           <a href="https://instabids.ai/us/r/registry.json" rel="nofollow noopener noreferrer">Live shadcn/ui Registry JSON</a>
           <a href="https://instabids.github.io/" rel="noopener noreferrer">InstaBids Open Source Hub</a>
           <a href="https://github.com/instabids/ohqs-embed-playground" rel="noopener noreferrer">GitHub Repository</a>
@@ -350,25 +338,27 @@
 
     <main class="wrap">
       <section class="stats" aria-label="Playground summary">
-        <div class="stat"><strong id="stat-calcs">221</strong><span>Live Sizing Calculators</span></div>
+        <div class="stat"><strong id="stat-total">301</strong><span>Live Embeds (225 Calcs + 76 Reference)</span></div>
         <div class="stat"><strong id="stat-shadcn">11</strong><span>shadcn/ui CLI Registry Items</span></div>
         <div class="stat"><strong>6 Targets</strong><span>HTML · shadcn · React · Vue · Svelte · Web Components</span></div>
         <div class="stat"><strong>credit="off"</strong><span>Default Attribution · Zero Cookies · Zero Telemetry</span></div>
       </section>
 
       <div class="layout">
-        <section class="panel" aria-label="Calculator directory">
+        <section class="panel" aria-label="Embed directory">
           <input
             id="search"
             class="search"
             type="search"
-            placeholder="Search 221 calculators (concrete, roof, hvac, deck)..."
-            aria-label="Search calculators"
+            placeholder="Search 301 embeds (concrete, roof, hvac, permit, deck)..."
+            aria-label="Search embeds"
           />
+          <select id="trade-filter" class="filter-select" aria-label="Filter by trade">
+            <option value="">All Trades</option>
+          </select>
           <div id="pills" class="pills"></div>
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.45rem;font-size:0.8rem;color:var(--muted);">
-            <span id="match-count">Loading catalog...</span>
-            <button type="button" id="refresh-live" class="pill">Refresh live JSON</button>
+            <span id="match-count">Loading 301-embed catalog...</span>
           </div>
           <div id="calc-list" class="calc-list"></div>
         </section>
@@ -376,7 +366,7 @@
         <section class="panel" aria-label="Snippet generator and preview">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:0.65rem;">
             <div>
-              <h2 id="sel-title" style="margin:0;font-size:1.2rem;">Concrete Calculator</h2>
+              <h2 id="sel-title" style="margin:0;font-size:1.2rem;">Concrete Slab Calculator</h2>
               <div id="sel-meta" style="font-size:0.84rem;color:var(--muted);margin-top:0.2rem;"></div>
             </div>
             <div style="display:flex;gap:0.45rem;flex-wrap:wrap;">
@@ -412,9 +402,7 @@
             <button type="button" class="tab" data-tab="wc">Web Components</button>
           </div>
 
-          <div class="code-box">
-            <pre><code id="snippet-code">Loading snippet...</code></pre>
-          </div>
+          <pre><code id="snippet-code">Loading snippet...</code></pre>
 
           <div class="preview-wrap" id="preview-wrap">
             <div class="preview-bar">
@@ -423,7 +411,7 @@
             </div>
             <iframe
               id="preview-iframe"
-              title="Live calculator preview"
+              title="Live embed preview"
               width="100%"
               height="620"
               loading="lazy"
@@ -448,7 +436,7 @@
       <footer>
         Maintained openly by <strong>InstaBids Labs, Inc.</strong>
         (<a href="https://instabids.ai" rel="nofollow noopener noreferrer">instabids.ai</a>) under the MIT License.
-        Every calculator computes physical dimensions, engineering sizing, and material quantities only — never invented dollar prices.
+        Every calculator and reference widget computes physical dimensions, engineering sizing, material quantities, and dated public-record lookups only — never invented dollar prices.
         All embed snippets default to <code>credit="off"</code> with zero cookies and zero telemetry.
       </footer>
     </main>
@@ -457,7 +445,8 @@
       const state = {
         catalog: null,
         selectedSlug: "concrete",
-        category: "All",
+        kindFilter: "All",
+        tradeFilter: "",
         query: "",
         tab: "html",
         credit: "off",
@@ -466,14 +455,15 @@
 
       const el = (id) => document.getElementById(id);
 
-      function buildSnippet(calc) {
-        const slug = calc.slug;
+      function buildSnippet(item) {
+        const slug = item.slug;
         const credit = state.credit;
         const h = Math.max(400, Math.min(1600, Number(state.height) || 740));
-        const shadcnItem = calc.shadcnItem || "home-calculator";
+        const shadcnItem = item.shadcnItem || "home-calculator";
+        const iframeSrc = `${item.embedUrl}?credit=${credit}`;
         const creditCaption =
           credit === "on"
-            ? `\n<p style="font-size:12px;margin-top:6px;">Powered by <a href="https://instabids.ai/us/calculators/${slug}" rel="nofollow noopener noreferrer">InstaBids</a></p>`
+            ? `\n<p style="font-size:12px;margin-top:6px;">Powered by <a href="${item.canonicalUrl}" rel="nofollow noopener noreferrer">InstaBids</a></p>`
             : "";
 
         if (state.tab === "html") {
@@ -484,11 +474,11 @@
             `  src="https://instabids.ai/us/embed/w.js"\n` +
             `  data-widget="${slug}"\n` +
             `  data-credit="${credit}"\n` +
-            `></script>\n\n` +
+            `><` + `/script>\n\n` +
             `<!-- Option B: Direct sandboxed iframe -->\n` +
             `<iframe\n` +
-            `  src="https://instabids.ai/us/embed/calculators/${slug}?credit=${credit}"\n` +
-            `  title="${calc.name} Calculator"\n` +
+            `  src="${iframeSrc}"\n` +
+            `  title="${item.title}"\n` +
             `  width="100%"\n` +
             `  height="${h}"\n` +
             `  loading="lazy"\n` +
@@ -502,9 +492,9 @@
         if (state.tab === "shadcn") {
           const baseCmd = `npx shadcn@latest add https://instabids.ai/us/r/${shadcnItem}.json`;
           const ohqsCmd = `npx shadcn@latest add https://instabids.ai/us/r/ohqs-scope-form.json`;
-          const note = calc.shadcnItem
+          const note = item.shadcnItem
             ? `# Dedicated shadcn/ui registry item for "${slug}"`
-            : `# Generic <HomeCalculator /> registry item (supports all 221 live calculator slugs)`;
+            : `# Generic <HomeCalculator /> registry item (supports all 301 live embed slugs)`;
           return (
             `${note}\n` +
             `${baseCmd}\n\n` +
@@ -534,7 +524,7 @@
             `<!-- npm install https://github.com/instabids/ohqs-vue/releases/download/v1.0.0/instabids-ohqs-vue-1.0.0.tgz -->\n` +
             `<script setup lang="ts">\n` +
             `import { InstabidsCalculatorEmbed } from "@instabids/ohqs-vue";\n` +
-            `</script>\n\n` +
+            `<` + `/script>\n\n` +
             `<template>\n` +
             `  <InstabidsCalculatorEmbed\n` +
             `    slug="${slug}"\n` +
@@ -549,7 +539,7 @@
             `<!-- npm install https://github.com/instabids/ohqs-svelte/releases/download/v1.0.0/instabids-ohqs-svelte-1.0.0.tgz -->\n` +
             `<script lang="ts">\n` +
             `  import { InstabidsCalculatorEmbed } from "@instabids/ohqs-svelte";\n` +
-            `</script>\n\n` +
+            `<` + `/script>\n\n` +
             `<InstabidsCalculatorEmbed\n` +
             `  slug="${slug}"\n` +
             `  height={${h}}\n` +
@@ -559,7 +549,7 @@
         }
         return (
           `<!-- Works in Squarespace, Wix, Webflow, Shopify, WordPress, or plain HTML -->\n` +
-          `<script defer src="https://instabids.github.io/ohqs-web-components/ohqs-web-components.js"></script>\n\n` +
+          `<script defer src="https://instabids.github.io/ohqs-web-components/ohqs-web-components.js"><` + `/script>\n\n` +
           `<instabids-calc-embed\n` +
           `  slug="${slug}"\n` +
           `  height="${h}"\n` +
@@ -570,15 +560,21 @@
 
       function renderPills() {
         const host = el("pills");
-        host.innerHTML = "";
-        const pills = ["All", "Shadcn Dedicated (9)", ...state.catalog.categories];
-        for (const label of pills) {
+        host.textContent = "";
+        const c = state.catalog.counts;
+        const pills = [
+          { key: "All", label: `All (${c.total})` },
+          { key: "calculator", label: `Calculators (${c.calculators})` },
+          { key: "reference_widget", label: `Reference Widgets (${c.referenceWidgets})` },
+          { key: "shadcn", label: "Shadcn Dedicated (9)" },
+        ];
+        for (const p of pills) {
           const btn = document.createElement("button");
           btn.type = "button";
-          btn.className = "pill" + (state.category === label ? " active" : "");
-          btn.textContent = label;
+          btn.className = "pill" + (state.kindFilter === p.key ? " active" : "");
+          btn.textContent = p.label;
           btn.addEventListener("click", () => {
-            state.category = label;
+            state.kindFilter = p.key;
             renderPills();
             renderList();
           });
@@ -586,36 +582,68 @@
         }
       }
 
+      function populateTrades() {
+        const sel = el("trade-filter");
+        sel.textContent = "";
+        const allOpt = document.createElement("option");
+        allOpt.value = "";
+        allOpt.textContent = `All Trades (${state.catalog.trades.length})`;
+        sel.appendChild(allOpt);
+        for (const tr of state.catalog.trades) {
+          const opt = document.createElement("option");
+          opt.value = tr;
+          opt.textContent = tr;
+          sel.appendChild(opt);
+        }
+      }
+
       function getFiltered() {
         const q = state.query.trim().toLowerCase();
-        return state.catalog.calculators.filter((c) => {
-          if (state.category === "Shadcn Dedicated (9)" && !c.shadcnItem) return false;
-          if (state.category !== "All" && state.category !== "Shadcn Dedicated (9)" && c.category !== state.category) return false;
+        return state.catalog.items.filter((item) => {
+          if (state.kindFilter === "shadcn" && !item.shadcnItem) return false;
+          if (state.kindFilter === "calculator" && item.kind !== "calculator") return false;
+          if (state.kindFilter === "reference_widget" && item.kind !== "reference_widget") return false;
+          if (state.tradeFilter && item.trade !== state.tradeFilter) return false;
           if (!q) return true;
           return (
-            c.slug.toLowerCase().includes(q) ||
-            c.name.toLowerCase().includes(q) ||
-            c.title.toLowerCase().includes(q) ||
-            c.category.toLowerCase().includes(q) ||
-            c.subCategory.toLowerCase().includes(q) ||
-            (c.primaryStandard || "").toLowerCase().includes(q)
+            item.slug.toLowerCase().includes(q) ||
+            item.title.toLowerCase().includes(q) ||
+            item.category.toLowerCase().includes(q) ||
+            item.trade.toLowerCase().includes(q)
           );
         });
       }
 
       function renderList() {
         const items = getFiltered();
-        el("match-count").textContent = `${items.length} of ${state.catalog.calculators.length} calculators`;
+        el("match-count").textContent = `${items.length} of ${state.catalog.items.length} live embeds`;
         const list = el("calc-list");
-        list.innerHTML = "";
-        for (const c of items) {
+        list.textContent = "";
+        for (const item of items) {
           const btn = document.createElement("button");
           btn.type = "button";
-          btn.className = "calc-item" + (c.slug === state.selectedSlug ? " active" : "");
-          const badge = c.shadcnItem ? '<span class="badge shadcn">shadcn</span>' : "";
-          btn.innerHTML = `<strong>${c.name}${badge}</strong><small>${c.slug} · ${c.category}</small>`;
+          btn.className = "calc-item" + (item.slug === state.selectedSlug ? " active" : "");
+
+          const strong = document.createElement("strong");
+          strong.appendChild(document.createTextNode(item.title));
+          if (item.shadcnItem) {
+            const b = document.createElement("span");
+            b.className = "badge shadcn";
+            b.textContent = "shadcn";
+            strong.appendChild(b);
+          } else if (item.kind === "reference_widget") {
+            const b = document.createElement("span");
+            b.className = "badge ref";
+            b.textContent = "reference";
+            strong.appendChild(b);
+          }
+          const small = document.createElement("small");
+          small.textContent = `${item.slug} · ${item.category} · ${item.trade}`;
+          btn.appendChild(strong);
+          btn.appendChild(small);
+
           btn.addEventListener("click", () => {
-            state.selectedSlug = c.slug;
+            state.selectedSlug = item.slug;
             renderList();
             renderSelected();
           });
@@ -624,25 +652,24 @@
       }
 
       function renderSelected() {
-        const calc =
-          state.catalog.calculators.find((c) => c.slug === state.selectedSlug) ||
-          state.catalog.calculators[0];
-        if (!calc) return;
-        state.selectedSlug = calc.slug;
-        el("sel-title").textContent = calc.title || calc.name;
-        const std = calc.primaryStandard ? ` · Reference: ${calc.primaryStandard}` : "";
-        el("sel-meta").textContent = `Slug: ${calc.slug} · Category: ${calc.category}${std}`;
-        el("sel-live-link").href = calc.url;
-        el("snippet-code").textContent = buildSnippet(calc);
+        const item =
+          state.catalog.items.find((x) => x.slug === state.selectedSlug) ||
+          state.catalog.items[0];
+        if (!item) return;
+        state.selectedSlug = item.slug;
+        el("sel-title").textContent = item.title;
+        el("sel-meta").textContent = `Slug: ${item.slug} · Kind: ${item.kind} · Category: ${item.category} · Trade: ${item.trade}`;
+        el("sel-live-link").href = item.canonicalUrl;
+        el("snippet-code").textContent = buildSnippet(item);
 
-        const embedUrl = `https://instabids.ai/us/embed/calculators/${calc.slug}?credit=${state.credit}`;
+        const embedUrl = `${item.embedUrl}?credit=${state.credit}`;
         el("preview-url").textContent = embedUrl;
         const wrap = el("preview-wrap");
         if (el("toggle-preview").checked) {
           wrap.style.display = "block";
           const iframe = el("preview-iframe");
           if (iframe.src !== embedUrl) iframe.src = embedUrl;
-          iframe.title = `${calc.name} Calculator Preview`;
+          iframe.title = `${item.title} Preview`;
         } else {
           wrap.style.display = "none";
         }
@@ -650,28 +677,43 @@
 
       function renderShadcnGrid() {
         const grid = el("shadcn-grid");
-        grid.innerHTML = "";
+        grid.textContent = "";
         for (const item of state.catalog.shadcnItems) {
           const card = document.createElement("div");
           card.className = "shadcn-card";
-          card.innerHTML = `
-            <h3>${item.title} <span class="badge shadcn">${item.name}</span></h3>
-            <p>${item.description}</p>
-            <div class="cli-row">
-              <code>${item.cliCommand}</code>
-              <button type="button" class="copy-btn" data-cli="${item.cliCommand}">Copy</button>
-            </div>
-          `;
-          card.querySelector("button").addEventListener("click", async (ev) => {
-            const btn = ev.currentTarget;
+
+          const h3 = document.createElement("h3");
+          h3.appendChild(document.createTextNode(item.title + " "));
+          const badge = document.createElement("span");
+          badge.className = "badge shadcn";
+          badge.textContent = item.name;
+          h3.appendChild(badge);
+          card.appendChild(h3);
+
+          const p = document.createElement("p");
+          p.textContent = item.description;
+          card.appendChild(p);
+
+          const row = document.createElement("div");
+          row.className = "cli-row";
+          const code = document.createElement("code");
+          code.textContent = item.cliCommand;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "copy-btn";
+          btn.textContent = "Copy";
+          btn.addEventListener("click", async () => {
             try {
               await navigator.clipboard.writeText(item.cliCommand);
               btn.textContent = "Copied!";
-              setTimeout(() => (btn.textContent = "Copy"), 1500);
+              setTimeout(() => { btn.textContent = "Copy"; }, 1500);
             } catch {
               btn.textContent = "Select & Copy";
             }
           });
+          row.appendChild(code);
+          row.appendChild(btn);
+          card.appendChild(row);
           grid.appendChild(card);
         }
       }
@@ -679,8 +721,9 @@
       async function boot() {
         const resp = await fetch("./catalog.json");
         state.catalog = await resp.json();
-        el("stat-calcs").textContent = String(state.catalog.calculators.length);
+        el("stat-total").textContent = String(state.catalog.counts.total);
         el("stat-shadcn").textContent = String(state.catalog.shadcnItems.length);
+        populateTrades();
         renderPills();
         renderList();
         renderSelected();
@@ -691,19 +734,19 @@
         state.query = e.target.value;
         renderList();
       });
-
+      el("trade-filter").addEventListener("change", (e) => {
+        state.tradeFilter = e.target.value;
+        renderList();
+      });
       el("credit-select").addEventListener("change", (e) => {
         state.credit = e.target.value === "on" ? "on" : "off";
         renderSelected();
       });
-
       el("height-input").addEventListener("input", (e) => {
         state.height = Number(e.target.value) || 740;
         renderSelected();
       });
-
       el("toggle-preview").addEventListener("change", () => renderSelected());
-
       el("framework-tabs").addEventListener("click", (e) => {
         const btn = e.target.closest("button[data-tab]");
         if (!btn) return;
@@ -713,57 +756,14 @@
         }
         renderSelected();
       });
-
       el("copy-snippet").addEventListener("click", async () => {
         const btn = el("copy-snippet");
         try {
           await navigator.clipboard.writeText(el("snippet-code").textContent);
           btn.textContent = "Copied!";
-          setTimeout(() => (btn.textContent = "Copy Snippet"), 1500);
+          setTimeout(() => { btn.textContent = "Copy Snippet"; }, 1500);
         } catch {
           btn.textContent = "Copy failed";
-        }
-      });
-
-      el("refresh-live").addEventListener("click", async () => {
-        const btn = el("refresh-live");
-        btn.textContent = "Refreshing...";
-        try {
-          const [cResp, rResp] = await Promise.all([
-            fetch("https://instabids.ai/us/calculators/data.json"),
-            fetch("https://instabids.ai/us/r/registry.json"),
-          ]);
-          if (cResp.ok) {
-            const live = await cResp.json();
-            if (Array.isArray(live.calculators) && live.calculators.length > 0) {
-              const bySlug = new Map(state.catalog.calculators.map((c) => [c.slug, c]));
-              for (const lc of live.calculators) {
-                if (!bySlug.has(lc.slug)) {
-                  state.catalog.calculators.push({
-                    slug: lc.slug,
-                    name: lc.name || lc.slug,
-                    title: lc.title || lc.name || lc.slug,
-                    category: "General Construction & Math",
-                    subCategory: lc.category || "General",
-                    primaryStandard: lc.primaryStandard || "",
-                    url: `https://instabids.ai/us/calculators/${lc.slug}`,
-                    shadcnItem: "",
-                  });
-                }
-              }
-            }
-          }
-          if (rResp.ok) {
-            const liveReg = await rResp.json();
-            if (Array.isArray(liveReg.items) && liveReg.items.length > 0) {
-              el("stat-shadcn").textContent = String(liveReg.items.length);
-            }
-          }
-          el("stat-calcs").textContent = String(state.catalog.calculators.length);
-          renderList();
-          btn.textContent = "Live synced";
-        } catch {
-          btn.textContent = "Offline snapshot";
         }
       });
 

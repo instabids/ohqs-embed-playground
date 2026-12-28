@@ -1,9 +1,9 @@
 # OHQS Embed & shadcn/ui Snippet Playground
 
-Zero-dependency, cookie-free interactive embed generator and **shadcn/ui** CLI snippet studio for all **221+ live U.S. home-project sizing calculators** and **11 installable `shadcn/ui` registry items** maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
+Zero-dependency, cookie-free interactive embed generator and **shadcn/ui** CLI snippet studio for all **301 live U.S. home-project embeds (`225` sizing calculators + `76` reference widgets)** and **11 installable `shadcn/ui` registry items** maintained by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)).
 
 - **Live Interactive Studio (GitHub Pages):** [instabids.github.io/ohqs-embed-playground](https://instabids.github.io/ohqs-embed-playground/)
-- **Live Calculator Catalog JSON:** [`instabids.ai/us/calculators/data.json`](https://instabids.ai/us/calculators/data.json) (`221` live calculators across `11` category sub-hubs)
+- **Live Calculator Directory:** [`instabids.ai/us/calculators`](https://instabids.ai/us/calculators) (`225` live calculators + `76` live reference widgets = `301` live embeds)
 - **Live shadcn/ui Registry:** [`instabids.ai/us/r/registry.json`](https://instabids.ai/us/r/registry.json) (`11` CLI-installable items)
 
 ## Supported 1-Click Copy Targets
@@ -17,9 +17,9 @@ Zero-dependency, cookie-free interactive embed generator and **shadcn/ui** CLI s
 
 ## Product & Privacy Boundaries
 
-- **Pure physical quantities only:** Every calculator computes dimensions, volumes, loads, airflow, and material counts — never invented dollar prices or cost estimates.
+- **Pure physical quantities & reference lookups only:** Every calculator and reference widget computes dimensions, volumes, loads, airflow, material counts, and dated public-record lookups — never invented dollar prices or cost estimates.
 - **Neutral attribution off by default:** Every generated snippet defaults to `credit="off"` / `data-credit="off"`. Optional credit captions use `rel="nofollow noopener noreferrer"`.
-- **Zero cookies, zero API keys, zero telemetry.**
+- **Zero cookies, zero API keys, zero telemetry, zero `innerHTML`.**
 
 ## Validation
 

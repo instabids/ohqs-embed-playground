@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-embed-playground catalog.json, index.html, attribution defaults, and link hygiene."""
+"""Validate ohqs-embed-playground 301-embed catalog.json, index.html, zero-innerHTML, attribution defaults, and link hygiene."""
 import json
 import re
 import sys
@@ -16,38 +16,57 @@ def main() -> int:
 
     raw_catalog = catalog_path.read_text(encoding="utf-8")
     catalog = json.loads(raw_catalog)
-    calcs = catalog["calculators"]
+    items = catalog["items"]
     shadcn = catalog["shadcnItems"]
-    cats = catalog["categories"]
 
-    assert len(calcs) == 221, f"Expected 221 calculators, got {len(calcs)}"
-    assert len({c["slug"] for c in calcs}) == 221, "Duplicate calculator slugs"
-    assert len(cats) == 11, f"Expected 11 categories, got {len(cats)}"
+    calcs = [x for x in items if x["kind"] == "calculator"]
+    refs = [x for x in items if x["kind"] == "reference_widget"]
+
+    assert len(items) == 301, f"Expected 301 live embeds, got {len(items)}"
+    assert len(calcs) == 225, f"Expected 225 calculators, got {len(calcs)}"
+    assert len(refs) == 76, f"Expected 76 reference widgets, got {len(refs)}"
+    assert len({x["slug"] for x in items}) == 301, "Duplicate embed slugs"
     assert len(shadcn) == 11, f"Expected 11 shadcn items, got {len(shadcn)}"
+    shadcn_names = {s["name"] for s in shadcn}
+    dedicated_names = {n for n in shadcn_names if n.endswith("-calculator") and n != "home-calculator"}
+    assert len(dedicated_names) == 9, f"Expected 9 dedicated shadcn calculator items, got {len(dedicated_names)}"
+    linked_shadcn = set()
     assert catalog["registryUrl"] == "https://instabids.ai/us/r/registry.json"
     assert catalog["embedScriptUrl"] == "https://instabids.ai/us/embed/w.js"
+    for x in items:
+        assert x["embedUrl"].startswith("https://instabids.ai/us/embed/"), f"Bad embedUrl: {x['embedUrl']}"
+        assert x["canonicalUrl"].startswith("https://instabids.ai/us/"), f"Bad canonicalUrl: {x['canonicalUrl']}"
+        if x.get("shadcnItem"):
+            assert x["shadcnItem"] in shadcn_names, f"Broken shadcnItem ref {x['shadcnItem']} on {x['slug']}"
+            linked_shadcn.add(x["shadcnItem"])
+    assert linked_shadcn == dedicated_names, f"Dedicated shadcn mismatch: {linked_shadcn ^ dedicated_names}"
 
     html = html_path.read_text(encoding="utf-8")
-    assert 'value="off" selected' in html or "credit: \"off\"" in html or 'credit = "off"' in html, "credit=off must be default"
+    assert "innerHTML" not in html, "index.html must not use innerHTML"
+    assert "localStorage" not in html and "sessionStorage" not in html and "document.cookie" not in html
+    assert 'value="off" selected' in html, "credit=off must be default"
     assert "https://instabids.ai/us/embed/w.js" in html
-    assert "https://instabids.ai/us/r/" in html
+    assert "https://instabids.ai/us/r/registry.json" in html
+    assert not re.search(r"instabids\.ai/r/", html), "Found unprefixed instabids.ai/r/ URL"
     assert "@instabids/ohqs-react" in html
     assert "@instabids/ohqs-vue" in html
     assert "@instabids/ohqs-svelte" in html
     assert "instabids-calc-embed" in html
 
-    # Check every static <a> linking to instabids.ai has rel="nofollow noopener noreferrer"
     for m in re.finditer(r"<a\b[^>]*href=[\"']https://instabids\.ai[^\"']*[\"'][^>]*>", html, flags=re.I):
         tag = m.group(0)
         assert 'rel="nofollow noopener noreferrer"' in tag, f"Missing rel=nofollow noopener noreferrer on: {tag}"
 
-    # Zero dollar figures and zero prohibited terms across both files
     for label, text in [("catalog.json", raw_catalog), ("index.html", html)]:
         assert not re.findall(r"\$\d[\d,\.]*", text), f"Dollar figure found in {label}"
         assert "cornell" not in text.lower(), f"Cornell found in {label}"
-        assert not re.search(r"\b(verified|approved|vetted|screened|licensed|guaranteed|backed by)\b", text, flags=re.I), f"Prohibited word in {label}"
+        assert not re.search(
+            r"\b(verified|approved|vetted|screened|licensed|guaranteed|backed by|pilot)\b",
+            text,
+            flags=re.I,
+        ), f"Prohibited word in {label}"
 
-    print(f"PLAYGROUND_VALIDATED calculators={len(calcs)} categories={len(cats)} shadcn_items={len(shadcn)} frameworks=6")
+    print(f"PLAYGROUND_VALIDATED total_embeds={len(items)} calculators={len(calcs)} reference_widgets={len(refs)} shadcn_items={len(shadcn)} frameworks=6")
     return 0
 
 
