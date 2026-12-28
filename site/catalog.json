@@ -1,0 +1,2285 @@
+{
+  "schemaVersion": "1.0.0",
+  "updated": "2026-12-28",
+  "sourceIndexUrl": "https://instabids.ai/us/calculators/data.json",
+  "registryUrl": "https://instabids.ai/us/r/registry.json",
+  "embedScriptUrl": "https://instabids.ai/us/embed/w.js",
+  "embedIframeBase": "https://instabids.ai/us/embed/calculators",
+  "calculatorCount": 217,
+  "categoryCount": 11,
+  "categories": [
+    "Concrete, Masonry & Paving",
+    "Decks, Fences & Carpentry",
+    "Electrical, Solar & Backup Power",
+    "Flooring & Tile",
+    "General Construction & Math",
+    "HVAC, Ventilation & Insulation",
+    "Interior, Paint & Drywall",
+    "Landscaping, Grading & Drainage",
+    "Plumbing & Water Systems",
+    "Pools, Spas & Outdoor",
+    "Roofing & Exterior"
+  ],
+  "shadcnItems": [
+    {
+      "name": "home-calculator",
+      "type": "registry:component",
+      "title": "Home Project Calculator",
+      "description": "Zero-dependency, cookie-free React + Tailwind component for embedding any of the 217 live InstaBids home-project calculators with attribution off by default.",
+      "registryUrl": "https://instabids.ai/us/r/home-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/home-calculator.json"
+    },
+    {
+      "name": "ohqs-scope-form",
+      "type": "registry:component",
+      "title": "OHQS Bilingual Scope Form",
+      "description": "Offline bilingual (EN/ES) residential project scope intake widget using @ohqs/schema (47 forms, Draft 2020-12 JSON Schema, local branching).",
+      "registryUrl": "https://instabids.ai/us/r/ohqs-scope-form.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/ohqs-scope-form.json"
+    },
+    {
+      "name": "concrete-calculator",
+      "type": "registry:component",
+      "title": "Concrete Slab & Bag Calculator",
+      "description": "Cubic yards, concrete bags, and slab rebar sizing widget.",
+      "registryUrl": "https://instabids.ai/us/r/concrete-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/concrete-calculator.json"
+    },
+    {
+      "name": "paint-calculator",
+      "type": "registry:component",
+      "title": "Interior & Exterior Paint Calculator",
+      "description": "Wall/ceiling surface area and gallon coverage calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/paint-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/paint-calculator.json"
+    },
+    {
+      "name": "roof-squares-calculator",
+      "type": "registry:component",
+      "title": "Roof Squares Calculator",
+      "description": "Roof footprint, pitch multiplier, and roofing squares calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/roof-squares-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/roof-squares-calculator.json"
+    },
+    {
+      "name": "btu-hvac-sizing-calculator",
+      "type": "registry:component",
+      "title": "HVAC BTU Sizing Calculator",
+      "description": "Residential heating and cooling BTU capacity calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/btu-hvac-sizing-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/btu-hvac-sizing-calculator.json"
+    },
+    {
+      "name": "gravel-calculator",
+      "type": "registry:component",
+      "title": "Gravel, Sand & Topsoil Calculator",
+      "description": "Aggregate volume, tonnage, and geotextile roll calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/gravel-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/gravel-calculator.json"
+    },
+    {
+      "name": "drywall-calculator",
+      "type": "registry:component",
+      "title": "Drywall Sheets & Mud Calculator",
+      "description": "Drywall sheet counts, joint compound, and fastener calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/drywall-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/drywall-calculator.json"
+    },
+    {
+      "name": "fence-materials-calculator",
+      "type": "registry:component",
+      "title": "Fence Materials Calculator",
+      "description": "Fence posts, rails, pickets, and concrete footing calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/fence-materials-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/fence-materials-calculator.json"
+    },
+    {
+      "name": "deck-boards-calculator",
+      "type": "registry:component",
+      "title": "Deck Boards Calculator",
+      "description": "Decking board count, spacing, and linear footage calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/deck-boards-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/deck-boards-calculator.json"
+    },
+    {
+      "name": "attic-insulation-sizing-calculator",
+      "type": "registry:component",
+      "title": "Attic Insulation Sizing Calculator",
+      "description": "Attic R-value insulation bags, batts, and coverage calculator widget.",
+      "registryUrl": "https://instabids.ai/us/r/attic-insulation-sizing-calculator.json",
+      "cliCommand": "npx shadcn@latest add https://instabids.ai/us/r/attic-insulation-sizing-calculator.json"
+    }
+  ],
+  "calculators": [
+    {
+      "slug": "concrete",
+      "name": "Concrete",
+      "title": "Concrete Calculator — Cubic Yards, Bags & Slab",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Structural & Flatwork",
+      "primaryStandard": "ACI 302.1R & ASTM C387",
+      "url": "https://instabids.ai/us/calculators/concrete",
+      "shadcnItem": "concrete-calculator"
+    },
+    {
+      "slug": "square-footage",
+      "name": "Square Footage",
+      "title": "Square Footage Calculator — Rooms, Shapes & Waste",
+      "category": "General Construction & Math",
+      "subCategory": "Area & Takeoffs",
+      "primaryStandard": "ANSI Z765 & Standard Planar Geometry",
+      "url": "https://instabids.ai/us/calculators/square-footage",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "paint",
+      "name": "Paint",
+      "title": "Paint Calculator — Wall & Ceiling Gallons + Primer",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior & Exterior Finishes",
+      "primaryStandard": "PDCA / Manufacturer Spread-Rate Standards",
+      "url": "https://instabids.ai/us/calculators/paint",
+      "shadcnItem": "paint-calculator"
+    },
+    {
+      "slug": "deck-boards",
+      "name": "Deck Boards",
+      "title": "Deck Board Calculator — Boards, Joists & Fasteners",
+      "category": "Roofing & Exterior",
+      "subCategory": "Outdoor Structures",
+      "primaryStandard": "IRC Section R507 & DCA 6 Prescriptive Wood Deck Guide",
+      "url": "https://instabids.ai/us/calculators/deck-boards",
+      "shadcnItem": "deck-boards-calculator"
+    },
+    {
+      "slug": "btu-hvac-sizing",
+      "name": "BTU / HVAC Sizing",
+      "title": "BTU Calculator — Cooling Tonnage & Heating Load",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "InstaBids planning estimate before ACCA Manual J",
+      "url": "https://instabids.ai/us/calculators/btu-hvac-sizing",
+      "shadcnItem": "btu-hvac-sizing-calculator"
+    },
+    {
+      "slug": "roof-squares",
+      "name": "Roof Squares",
+      "title": "Roof Squares Calculator (Pitch & Tear-Off Scope)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Exterior Envelope",
+      "primaryStandard": "NRCA Steep-Slope Roofing Manual & IRC Chapter 9",
+      "url": "https://instabids.ai/us/calculators/roof-squares",
+      "shadcnItem": "roof-squares-calculator"
+    },
+    {
+      "slug": "fence-materials",
+      "name": "Fence Materials",
+      "title": "Fence Materials Calculator (Posts, Rails & Pickets)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Site & Perimeter",
+      "primaryStandard": "ASTM F537 & Local Zoning / IRC Pool-Barrier Rules",
+      "url": "https://instabids.ai/us/calculators/fence-materials",
+      "shadcnItem": "fence-materials-calculator"
+    },
+    {
+      "slug": "mulch",
+      "name": "Mulch",
+      "title": "Mulch Calculator (Cubic Yards, Bags & Bed Depth)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Landscaping & Grounds",
+      "primaryStandard": "EPA WaterSense & Penn State Extension Mulching Guide",
+      "url": "https://instabids.ai/us/calculators/mulch",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "drywall",
+      "name": "Drywall",
+      "title": "Drywall Calculator (Sheets, Compound, Tape & Screws)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior Walls & Ceilings",
+      "primaryStandard": "IRC Section R702.3 & GA-214 Finish Levels 3–5",
+      "url": "https://instabids.ai/us/calculators/drywall",
+      "shadcnItem": "drywall-calculator"
+    },
+    {
+      "slug": "gravel",
+      "name": "Gravel, Sand & Topsoil",
+      "title": "Gravel Calculator (Cubic Yards, Tons & Compaction)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Sitework & Aggregates",
+      "primaryStandard": "IRC Section R401.3 Drainage & Standard Aggregate Densities",
+      "url": "https://instabids.ai/us/calculators/gravel",
+      "shadcnItem": "gravel-calculator"
+    },
+    {
+      "slug": "water-heater-sizing",
+      "name": "Water Heater Sizing",
+      "title": "Water Heater Size Calculator (FHR & Tankless GPM)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Hot Water",
+      "primaryStandard": "DOE 10 CFR 430 Appendix E & IRC Section P2801",
+      "url": "https://instabids.ai/us/calculators/water-heater-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "electrical-panel-load",
+      "name": "Electrical Panel Load",
+      "title": "Electrical Panel Load Calculator (NEC 220.82 Amps)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "NEC Article 220.82 Optional Dwelling Unit Calculation & NEC 625.42",
+      "url": "https://instabids.ai/us/calculators/electrical-panel-load",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "attic-insulation-sizing",
+      "name": "Attic Insulation Sizing",
+      "title": "Attic Insulation Calculator (2021 IECC R-Value)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Insulation & Weatherization",
+      "primaryStandard": "2021 IECC Table R402.1.3 & ENERGY STAR Seal and Insulate",
+      "url": "https://instabids.ai/us/calculators/attic-insulation-sizing",
+      "shadcnItem": "attic-insulation-sizing-calculator"
+    },
+    {
+      "slug": "siding-materials",
+      "name": "Siding Materials",
+      "title": "Siding Calculator (Squares, Planks, Housewrap & Trim)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior Siding & Envelope",
+      "primaryStandard": "IRC Section R703 Exterior Covering & EPA RRP (pre-1978)",
+      "url": "https://instabids.ai/us/calculators/siding-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tile-grout-mortar",
+      "name": "Tile, Mortar & Grout",
+      "title": "Tile & Grout Calculator (Boxes, Bags & Backer Board)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Flooring & Wet-Area Tile",
+      "primaryStandard": "IRC Section R702.4 Ceramic Tile & TCNA ANSI A108/A118",
+      "url": "https://instabids.ai/us/calculators/tile-grout-mortar",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tank-volume",
+      "name": "Tank Volume",
+      "title": "Tank Volume Calculator (Gallons, Fill & Weight)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Septic, Cisterns & Fuel Storage Tanks",
+      "primaryStandard": "NIST 231 cu in/gal Exact Volume & EPA Septic Reference",
+      "url": "https://instabids.ai/us/calculators/tank-volume",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "feet-and-inches",
+      "name": "Feet & Inches",
+      "title": "Feet and Inches Calculator (Fractions & Cut Lists)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Carpentry, Trim & Construction Math",
+      "primaryStandard": "NIST Handbook 44 Exact Inch/Foot Conversions & USDA FPL-GTR-282",
+      "url": "https://instabids.ai/us/calculators/feet-and-inches",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "cubic-feet",
+      "name": "Cubic Feet",
+      "title": "Cubic Feet Calculator (Mixed Units & Cubic Yards)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Volume, Excavation, Hauling & Moving",
+      "primaryStandard": "NIST Handbook 44 Volume Conversions & EPA C&D Reference",
+      "url": "https://instabids.ai/us/calculators/cubic-feet",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "board-foot",
+      "name": "Board Foot",
+      "title": "Board Foot Calculator (Lumber Tally, Waste & Weight)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Woodworking, Carpentry & Lumber",
+      "primaryStandard": "NIST Handbook 44 / NIST PS 20 & USDA FPL-GTR-282",
+      "url": "https://instabids.ai/us/calculators/board-foot",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pipe-volume",
+      "name": "Pipe Volume",
+      "title": "Pipe Volume Calculator (Gallons, Purge & Velocity)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing, Hydronics & Water Lines",
+      "primaryStandard": "IRC P2903 / IPC 604 & ASTM Pipe Inside-Diameter Tables",
+      "url": "https://instabids.ai/us/calculators/pipe-volume",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "cubic-yard",
+      "name": "Cubic Yard",
+      "title": "Cubic Yard Calculator (Volume, Bags & Bulk Delivery)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Volume, Excavation & Bulk Materials",
+      "primaryStandard": "NIST Handbook 44 Exact Cubic Yard & Metric Conversions",
+      "url": "https://instabids.ai/us/calculators/cubic-yard",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "sonotube-concrete",
+      "name": "Sonotube & Concrete Piers",
+      "title": "Sonotube Concrete Calculator (Yards & Bell Base)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete, Footings & Sitework",
+      "primaryStandard": "IRC Section R507.3 Deck Footings & ASTM C387 Bag Yields",
+      "url": "https://instabids.ai/us/calculators/sonotube-concrete",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wheelchair-ramp-slope",
+      "name": "Wheelchair Ramp Slope",
+      "title": "Wheelchair Ramp Slope Calculator (ADA 1:12)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Accessibility, Framing & Exterior Entry",
+      "primaryStandard": "2010 ADA Standards Section 405 & IRC Section R311.8",
+      "url": "https://instabids.ai/us/calculators/wheelchair-ramp-slope",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "cfm-airflow",
+      "name": "CFM & HVAC Airflow",
+      "title": "CFM Airflow Calculator (Room ACH, Hood & Ducts)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "IRC Section M1503.6, ASHRAE 62.2 & ACCA Manual D Velocity Guidelines",
+      "url": "https://instabids.ai/us/calculators/cfm-airflow",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "asphalt",
+      "name": "Asphalt Driveway Tonnage Calculator",
+      "title": "Asphalt Calculator (Driveway Tons & Base Stone)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Driveways & Paving",
+      "primaryStandard": "Asphalt Institute / Colorado APA Best Practices & NIST HB 44",
+      "url": "https://instabids.ai/us/calculators/asphalt",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "artificial-turf",
+      "name": "Artificial Turf & Base",
+      "title": "Artificial Turf Calculator (15-Ft Rolls & Infill)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Lawn, Grading & Exterior",
+      "primaryStandard": "EPA WaterSense Landscaping & NIST Conversions",
+      "url": "https://instabids.ai/us/calculators/artificial-turf",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "dehumidifier-sizing",
+      "name": "Dehumidifier Sizing",
+      "title": "Dehumidifier Sizing Calculator (DOE 2019 Pints/Day)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Moisture",
+      "primaryStandard": "ENERGY STAR DOE 2019 & U.S. EPA Moisture Guide",
+      "url": "https://instabids.ai/us/calculators/dehumidifier-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "epoxy-garage-floor",
+      "name": "Epoxy Garage Floor",
+      "title": "Epoxy Garage Floor Calculator (Gallons & Flake)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Floor Coatings",
+      "primaryStandard": "NIST 231 cu in/gal Volume-Solids Film Physics & EPA IAQ",
+      "url": "https://instabids.ai/us/calculators/epoxy-garage-floor",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "water-softener-sizing",
+      "name": "Water Softener Sizing",
+      "title": "Water Softener Sizing Calculator (Grains & Resin)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "USGS Hardness Scale & EPA WaterSense",
+      "url": "https://instabids.ai/us/calculators/water-softener-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tree-removal-weight",
+      "name": "Tree Weight & Drop Zone",
+      "title": "Tree Weight Calculator",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing, Drainage & Landscaping",
+      "primaryStandard": "USDA Forest Products Laboratory & ISA Arboriculture Drop-Zone Planning",
+      "url": "https://instabids.ai/us/calculators/tree-removal-weight",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "roof-pitch",
+      "name": "Roof Pitch & Rafter",
+      "title": "Roof Pitch Calculator (X:12 Ratio, Angle & Rafters)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Framing",
+      "primaryStandard": "NIST Geometric Standards & NRCA",
+      "url": "https://instabids.ai/us/calculators/roof-pitch",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "carpet",
+      "name": "Carpet & Broadloom Roll",
+      "title": "Carpet Calculator (Sq Yards, 12/15-Ft Rolls & Pad)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring & Interior",
+      "primaryStandard": "CRI Installation Standards & NIST",
+      "url": "https://instabids.ai/us/calculators/carpet",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "grass-seed",
+      "name": "Grass Seed & Lawn",
+      "title": "Grass Seed Calculator (Pounds, Bags & Fertilizer)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Lawn & Landscaping",
+      "primaryStandard": "University Extension & EPA WaterSense",
+      "url": "https://instabids.ai/us/calculators/grass-seed",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "backsplash-tile",
+      "name": "Backsplash Tile",
+      "title": "Backsplash Tile Calculator (Boxes, Grout & Trim)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "TCNA Handbook / ANSI A108",
+      "url": "https://instabids.ai/us/calculators/backsplash-tile",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "hardwood-flooring",
+      "name": "Hardwood Flooring",
+      "title": "Hardwood Flooring Calculator (Cartons, Cleats & Glue)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "NWFA Installation Guidelines / NIST",
+      "url": "https://instabids.ai/us/calculators/hardwood-flooring",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "laminate-flooring",
+      "name": "Laminate Flooring",
+      "title": "Laminate Flooring Calculator (Cartons & Trim)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "NALFA LF 01 / NIST",
+      "url": "https://instabids.ai/us/calculators/laminate-flooring",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "vinyl-fence",
+      "name": "Vinyl Fence",
+      "title": "Vinyl Fence Calculator (Panels, 5×5 Posts & Gates)",
+      "category": "Flooring & Tile",
+      "subCategory": "Fencing, Decking & Exterior Structures",
+      "primaryStandard": "ASTM F964 / AFA Guidelines",
+      "url": "https://instabids.ai/us/calculators/vinyl-fence",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "gutter-guards",
+      "name": "Gutter Guards",
+      "title": "Gutter Guards Calculator (Sections, Miters & Caps)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing, Siding & Drainage",
+      "primaryStandard": "SMACNA Architectural Sheet Metal / NIST",
+      "url": "https://instabids.ai/us/calculators/gutter-guards",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "hardwood-refinishing",
+      "name": "Hardwood Refinishing",
+      "title": "Hardwood Refinishing Calculator (Stain & Poly)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "NWFA Sand & Finish Guidelines / NIST",
+      "url": "https://instabids.ai/us/calculators/hardwood-refinishing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "caulk-and-sealant",
+      "name": "Caulk & Sealant",
+      "title": "Caulk Calculator (10.1-oz & 28-oz Tubes & Backer Rod)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Painting, Sealing & Weatherization",
+      "primaryStandard": "ASTM C920 / ENERGY STAR / NIST",
+      "url": "https://instabids.ai/us/calculators/caulk-and-sealant",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "aluminum-fence",
+      "name": "Aluminum Fence",
+      "title": "Aluminum Fence Calculator (6-ft Panels & Gates)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Fencing, Decking & Exterior Structures",
+      "primaryStandard": "ASTM F2408 / AFA Guidelines",
+      "url": "https://instabids.ai/us/calculators/aluminum-fence",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "kitchen-cabinets",
+      "name": "Kitchen Cabinets",
+      "title": "Kitchen Cabinet Calculator (Boxes, Hardware & Scope)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen, Bath & Cabinetry",
+      "primaryStandard": "ANSI/KCMA A161.1 / NIST",
+      "url": "https://instabids.ai/us/calculators/kitchen-cabinets",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "shed-foundation",
+      "name": "Shed Foundation",
+      "title": "Shed Foundation Calculator (Stone, Timbers & Deck)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Fencing, Decking & Exterior Structures",
+      "primaryStandard": "APA E30 / IRC R301 / NIST",
+      "url": "https://instabids.ai/us/calculators/shed-foundation",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "solar-battery-sizing",
+      "name": "Solar Battery Sizing",
+      "title": "Solar Battery Size Calculator (kWh, Modules & Scope)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "NEC Article 706 (Energy Storage Systems), NFPA 855 & IEEE 485",
+      "url": "https://instabids.ai/us/calculators/solar-battery-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "radiant-floor-heating",
+      "name": "Radiant Floor Heating",
+      "title": "Radiant Floor Heating Calculator (PEX & Watts)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "ASHRAE Radiant Systems Guidelines, ASTM F876 PEX & NEC 424.44",
+      "url": "https://instabids.ai/us/calculators/radiant-floor-heating",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "railing-baluster",
+      "name": "Railing & Baluster",
+      "title": "Railing & Baluster Spacing Calculator (IRC < 4-in Gap)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Fencing, Decking & Exterior Structures",
+      "primaryStandard": "IRC Section R312.1.3 (4-Inch Sphere Rule) & AWC DCA 6",
+      "url": "https://instabids.ai/us/calculators/railing-baluster",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "bathroom-exhaust-fan",
+      "name": "Bathroom Exhaust Fan",
+      "title": "Bathroom Exhaust Fan Calculator",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Moisture",
+      "primaryStandard": "ASHRAE 62.2, Home Ventilating Institute (HVI) & IRC Section M1505",
+      "url": "https://instabids.ai/us/calculators/bathroom-exhaust-fan",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-pump-sizing",
+      "name": "Pool Pump Sizing",
+      "title": "Pool Pump Sizing Calculator (GPM, Turnover & Pump HP)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "DOE 10 CFR 431 Subpart Y & ANSI/APSP-7 Suction Entrapment Velocity",
+      "url": "https://instabids.ai/us/calculators/pool-pump-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "countertop-square-footage",
+      "name": "Countertop Square Footage",
+      "title": "Countertop Sq Ft Calculator (Quartz, Granite)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen, Bath & Cabinetry",
+      "primaryStandard": "NKBA Kitchen Planning Guidelines & Natural Stone Institute (NSI) Manual",
+      "url": "https://instabids.ai/us/calculators/countertop-square-footage",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-heater-sizing",
+      "name": "Pool Heater Sizing",
+      "title": "Pool Heater Size Calculator (BTU, Heat Pump & Gas)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "U.S. DOE Energy Saver Swimming Pool Heating Sizing Guidelines",
+      "url": "https://instabids.ai/us/calculators/pool-heater-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "well-pump-sizing",
+      "name": "Well Pump Sizing",
+      "title": "Well Pump Sizing Calculator (GPM, TDH & Pump HP)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "International Plumbing Code (IPC) & Water Systems Council (WSC) Sizing Method",
+      "url": "https://instabids.ai/us/calculators/well-pump-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "heated-driveway-sizing",
+      "name": "Heated Driveway Sizing",
+      "title": "Heated Driveway Calculator (Watts, Amps & PEX Loops)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Driveways & Paving",
+      "primaryStandard": "NEC Article 426 (Fixed Outdoor Electric Deicing) & ASHRAE Snow-Melting Guidelines",
+      "url": "https://instabids.ai/us/calculators/heated-driveway-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "crawlspace-insulation-sizing",
+      "name": "Crawlspace Insulation",
+      "title": "Crawlspace Insulation Calculator (IECC R-Value)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Insulation & Weatherization",
+      "primaryStandard": "2021 IECC Table R402.1.3 & IRC Section R408.3 (Unvented Crawl Spaces)",
+      "url": "https://instabids.ai/us/calculators/crawlspace-insulation-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "hot-tub-electrical-pad-sizing",
+      "name": "Hot Tub Electrical & Pad",
+      "title": "Hot Tub Electrical Calculator (GFCI, PSF)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "NEC Article 680 Part IV (Spas & Hot Tubs) & ACI 318 Residential Concrete Slab Guidelines",
+      "url": "https://instabids.ai/us/calculators/hot-tub-electrical-pad-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "geothermal-loop-sizing",
+      "name": "Geothermal Loop Sizing",
+      "title": "Geothermal Loop Sizing Calculator (Borehole & Trench)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "U.S. DOE Geothermal Heat Pump Sizing & IGSHPA Closed-Loop Ground Heat Exchanger Standards",
+      "url": "https://instabids.ai/us/calculators/geothermal-loop-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-fence-barrier-sizing",
+      "name": "Pool Fence Barrier",
+      "title": "Pool Fence Barrier Calculator (ISPSC 305)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Fencing, Decking & Exterior Structures",
+      "primaryStandard": "International Swimming Pool and Spa Code (ISPSC Section 305) & U.S. CPSC Publication 362",
+      "url": "https://instabids.ai/us/calculators/pool-fence-barrier-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "chimney-liner-sizing",
+      "name": "Chimney Liner Sizing",
+      "title": "Chimney Liner Size Calculator (NFPA 211 Diameter)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "NFPA 211 (Chimneys, Fireplaces, Vents & Solid Fuel-Burning Appliances) & IRC Section M1801",
+      "url": "https://instabids.ai/us/calculators/chimney-liner-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "skylight-daylight-sizing",
+      "name": "Skylight Daylight Sizing",
+      "title": "Skylight Sizing & Daylight Ratio Calculator (IRC R303, IECC)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Exterior Envelope",
+      "primaryStandard": "IRC Section R303.1 (Habitable Light & Ventilation) & 2021 IECC Table R402.1.3 Skylight Limits",
+      "url": "https://instabids.ai/us/calculators/skylight-daylight-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "heat-pump-water-heater-sizing",
+      "name": "Heat Pump Water Heater",
+      "title": "Heat Pump Water Heater Calculator (FHR)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Plumbing & Hot Water",
+      "primaryStandard": "DOE 10 CFR 430.32(d) Water Heater Standards & ENERGY STAR Heat Pump Water Heater Guidelines",
+      "url": "https://instabids.ai/us/calculators/heat-pump-water-heater-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "soundproofing-stc-materials",
+      "name": "Soundproofing Materials",
+      "title": "Soundproofing Materials Calculator (STC & Drywall)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Interior Walls & Ceilings",
+      "primaryStandard": "ASTM E90 Airborne Sound Transmission Loss & IRC Appendix K (Sound Transmission)",
+      "url": "https://instabids.ai/us/calculators/soundproofing-stc-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "impact-window-wind-load-sizing",
+      "name": "Impact Window Sizing",
+      "title": "Impact Window Sizing Calculator (DP Rating, Area)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior Siding & Envelope",
+      "primaryStandard": "ASTM E1886 / E1996 Windborne Debris Impact Standards & ASCE 7 Wind Load Guidelines",
+      "url": "https://instabids.ai/us/calculators/impact-window-wind-load-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "powered-attic-fan-sizing",
+      "name": "Powered Attic Fan",
+      "title": "Powered Attic Fan Calculator (HVI CFM, NFVA)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "Home Ventilating Institute (HVI) Sizing Guidelines & IRC Section R806.2 Attic Ventilation",
+      "url": "https://instabids.ai/us/calculators/powered-attic-fan-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "outdoor-kitchen-layout-sizing",
+      "name": "Outdoor Kitchen Island",
+      "title": "Outdoor Kitchen Calculator (CMU, Studs)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Outdoor Structures",
+      "primaryStandard": "NFPA 54 (National Fuel Gas Code), NEC 210.8 (Outdoor GFCI) & ACI 318 Masonry Guidelines",
+      "url": "https://instabids.ai/us/calculators/outdoor-kitchen-layout-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "transfer-switch-circuit-sizing",
+      "name": "Transfer Switch Sizing",
+      "title": "Transfer Switch Size Calculator (30A, 50A)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "NEC Article 702 (Optional Standby Systems) & NEMA L14-30 / CS6375 Inlet Standards",
+      "url": "https://instabids.ai/us/calculators/transfer-switch-circuit-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "sunroom-enclosure-sizing",
+      "name": "Sunroom Enclosure",
+      "title": "Sunroom & Screen Porch Framing & Glazing Calculator (IRC)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Outdoor Structures",
+      "primaryStandard": "IRC Section R301 (Structural Loads) & 2021 IECC Section R402.2.13 (Sunrooms)",
+      "url": "https://instabids.ai/us/calculators/sunroom-enclosure-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "gas-fireplace-insert-sizing",
+      "name": "Gas Fireplace Insert",
+      "title": "Gas Fireplace BTU Calculator",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "NFPA 54 (National Fuel Gas Code) & ANSI Z21.88 Vented Gas Fireplace Heaters",
+      "url": "https://instabids.ai/us/calculators/gas-fireplace-insert-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "radon-mitigation-fan-sizing",
+      "name": "Radon Mitigation Sizing",
+      "title": "Radon Fan Sizing Calculator (EPA)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Moisture",
+      "primaryStandard": "U.S. EPA Consumer's Guide to Radon Reduction & ANSI/AARST SGM-SF Soil Gas Mitigation",
+      "url": "https://instabids.ai/us/calculators/radon-mitigation-fan-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "custom-closet-shelving-sizing",
+      "name": "Custom Closet Storage",
+      "title": "Custom Closet Shelving Calculator (Walk-In)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Woodworking, Carpentry & Lumber",
+      "primaryStandard": "NKBA Closet Storage Planning Guidelines & U.S. EPA TSCA Title VI Composite Wood Standards",
+      "url": "https://instabids.ai/us/calculators/custom-closet-shelving-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tub-to-shower-conversion-sizing",
+      "name": "Tub-to-Shower Conversion",
+      "title": "Tub-to-Shower Conversion Calculator",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen, Bath & Cabinetry",
+      "primaryStandard": "IPC Section 421 / IRC P2708 (Shower Compartments) & TCNA Handbook Wet-Area Method B412",
+      "url": "https://instabids.ai/us/calculators/tub-to-shower-conversion-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "frameless-shower-glass-sizing",
+      "name": "Frameless Shower Glass",
+      "title": "Frameless Shower Glass Calculator",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen, Bath & Cabinetry",
+      "primaryStandard": "CPSC 16 CFR Part 1201 (Architectural Glazing Safety) & IRC Section R308.4",
+      "url": "https://instabids.ai/us/calculators/frameless-shower-glass-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "hurricane-shutter-panel-sizing",
+      "name": "Hurricane Shutters",
+      "title": "Hurricane Shutter Calculator (ASTM)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior Siding & Envelope",
+      "primaryStandard": "ASTM E1886 / E1996 Windborne Debris Impact Standards & Florida Building Code HVHZ",
+      "url": "https://instabids.ai/us/calculators/hurricane-shutter-panel-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-deck-resurfacing-materials",
+      "name": "Pool Deck Resurfacing",
+      "title": "Pool Deck Resurfacing Calculator",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Concrete & Floor Coatings",
+      "primaryStandard": "U.S. Access Board ADA Chapter 3 (Slip-Resistant Ground Surfaces) & ANSI A326.3 Wet DCOF",
+      "url": "https://instabids.ai/us/calculators/pool-deck-resurfacing-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "ptac-unit-btu-sizing",
+      "name": "PTAC Unit Sizing",
+      "title": "PTAC BTU Sizing Calculator",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "DOE 10 CFR 431.97 (PTAC Efficiency Standards) & NFPA 70 NEC Article 440",
+      "url": "https://instabids.ai/us/calculators/ptac-unit-btu-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "gas-line-pipe-sizing",
+      "name": "Gas Line Pipe Sizing",
+      "title": "Gas Line Pipe Sizing Calculator (NFPA 54 BTU)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "NFPA 54 (National Fuel Gas Code Table 6.2) & NFPA 58 (Liquefied Petroleum Gas Code)",
+      "url": "https://instabids.ai/us/calculators/gas-line-pipe-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "whole-house-water-filter-sizing",
+      "name": "Whole-House Water Filter",
+      "title": "Whole-House Water Filter Calculator (GPM)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "NSF/ANSI 42 & 53 Drinking Water Treatment Standards & U.S. EPA Safe Drinking Water Act",
+      "url": "https://instabids.ai/us/calculators/whole-house-water-filter-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "above-ground-pool-pad-sizing",
+      "name": "Above-Ground Pool Pad",
+      "title": "Above-Ground Pool Pad Calculator",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Outdoor Structures",
+      "primaryStandard": "NFPA 70 NEC Article 680 (Swimming Pools) & ISPSC Section 305 Barrier Requirements",
+      "url": "https://instabids.ai/us/calculators/above-ground-pool-pad-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pellet-stove-btu-vent-sizing",
+      "name": "Pellet Stove Sizing",
+      "title": "Pellet Stove BTU Calculator",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "U.S. EPA Residential Wood/Pellet Heater NSPS (Burn Wise) & NFPA 211 Solid-Fuel Venting",
+      "url": "https://instabids.ai/us/calculators/pellet-stove-btu-vent-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "home-ethernet-cat6-cable-sizing",
+      "name": "Home Ethernet Cat6 Wiring",
+      "title": "Home Cat6 Ethernet Cable Calculator",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "ANSI/TIA-568 Structured Cabling (100m Limit) & IEEE 802.3at PoE+ Power Budget",
+      "url": "https://instabids.ai/us/calculators/home-ethernet-cat6-cable-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "storm-shelter-safe-room-sizing",
+      "name": "Storm Shelter Safe Room",
+      "title": "Storm Shelter Sizing Calculator (FEMA P-320)",
+      "category": "General Construction & Math",
+      "subCategory": "Structural & Flatwork",
+      "primaryStandard": "FEMA P-320 (Taking Shelter from the Storm) & ICC 500 Storm Shelter Standard",
+      "url": "https://instabids.ai/us/calculators/storm-shelter-safe-room-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "front-stoop-steps-concrete-sizing",
+      "name": "Front Stoop & Steps",
+      "title": "Concrete Front Stoop & Entry Steps Calculator (IRC R311.7)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete, Footings & Sitework",
+      "primaryStandard": "IRC Section R311.7 (Stairways & Landings) & ACI 332 Residential Concrete",
+      "url": "https://instabids.ai/us/calculators/front-stoop-steps-concrete-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "whole-house-air-purifier-cfm-sizing",
+      "name": "Whole-House Air Purifier",
+      "title": "Whole-House Air Purifier Calculator",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Moisture",
+      "primaryStandard": "U.S. EPA Residential Air Cleaners Guidance & ASHRAE 62.2 / Standard 52.2 MERV",
+      "url": "https://instabids.ai/us/calculators/whole-house-air-purifier-cfm-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "main-water-line-pipe-sizing",
+      "name": "Main Water Service Line",
+      "title": "Main Water Line Sizing Calculator (IPC)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "IPC Section 604 / Appendix E (Water Supply Pipe Sizing) & U.S. EPA Lead Service Line Rules",
+      "url": "https://instabids.ai/us/calculators/main-water-line-pipe-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "security-camera-nvr-storage-sizing",
+      "name": "Security Camera & NVR",
+      "title": "Security Camera Storage Calculator",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "Axis video compression and camera power guidance",
+      "url": "https://instabids.ai/us/calculators/security-camera-nvr-storage-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "paver-patio",
+      "name": "Paver Patio",
+      "title": "Paver Patio Calculator (Pavers, Base Gravel & Sand)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Hardscaping, Patios & Drainage",
+      "primaryStandard": "IRC Section R401.3 Drainage & ASTM C33 Bedding Sand Spec",
+      "url": "https://instabids.ai/us/calculators/paver-patio",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "retaining-wall",
+      "name": "Retaining Wall",
+      "title": "Retaining Wall Calculator (Blocks, #57 Stone & Cap)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Hardscaping, Sitework & Structural Walls",
+      "primaryStandard": "IRC Section R404.4 Retaining Walls & R401.3 Drainage",
+      "url": "https://instabids.ai/us/calculators/retaining-wall",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "slope",
+      "name": "Slope & Grade",
+      "title": "Slope & Grade Calculator (%, Degrees, Ratio & Pitch)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Sitework, Grading & Drainage",
+      "primaryStandard": "IRC Section R401.3 Surface Drainage & 2010 ADA §405.2 Reference",
+      "url": "https://instabids.ai/us/calculators/slope",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "voltage-drop",
+      "name": "Voltage Drop & Wire Size",
+      "title": "Voltage Drop Calculator (NEC Ch 9 Table 8)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical, EV Charging & Feeders",
+      "primaryStandard": "NEC Chapter 9 Table 8, NEC 210.19 & NEC 215.2",
+      "url": "https://instabids.ai/us/calculators/voltage-drop",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "generator-sizing",
+      "name": "Generator Sizing",
+      "title": "Generator Size Calculator (NEC Art 702)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Backup Power, Electrical & Standby Systems",
+      "primaryStandard": "NEC Article 702 Optional Standby Systems & FEMA Ready.gov Safety",
+      "url": "https://instabids.ai/us/calculators/generator-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "solar-sizing",
+      "name": "Solar Panel Sizing",
+      "title": "Solar Panel Size Calculator (kW DC & Panel Count)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Solar PV, Energy & Electrical",
+      "primaryStandard": "Sandia PVPMC Performance Ratio & SAM Annual Yield Convention",
+      "url": "https://instabids.ai/us/calculators/solar-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "rafter-joist-span",
+      "name": "Rafter & Joist Span",
+      "title": "Rafter Length & Floor Joist Span Calculator (AWC NDS / IRC)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Structural Framing & Carpentry",
+      "primaryStandard": "2018 AWC NDS Table 4A/4B & IRC Sections R502.3 / R802.4",
+      "url": "https://instabids.ai/us/calculators/rafter-joist-span",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stair-stringer",
+      "name": "Stair Stringer",
+      "title": "Stair Stringer Calculator (1/16 in Rise & Run)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Structural Framing & Stairs",
+      "primaryStandard": "2021 IRC R311.7 / 2024 IRC R318.7 Reference & AWC DCA 6",
+      "url": "https://instabids.ai/us/calculators/stair-stringer",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "gutter-downspout",
+      "name": "Gutter & Downspout",
+      "title": "Gutter & Downspout Calculator (5-in vs 6-in GPM)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing, Gutters & Exterior Drainage",
+      "primaryStandard": "NOAA Atlas 14 Storm Intensity, SMACNA Capacity & IRC R401.3",
+      "url": "https://instabids.ai/us/calculators/gutter-downspout",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-volume",
+      "name": "Pool Volume & Pump Sizing Calculator",
+      "title": "Pool Volume Calculator (Gallons, GPM & Filter)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Pools & Outdoor Water",
+      "primaryStandard": "ENERGY STAR Pool Pumps & NIST Unit Conversions",
+      "url": "https://instabids.ai/us/calculators/pool-volume",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "brick-block",
+      "name": "Brick, CMU Block & Mortar Calculator",
+      "title": "Brick & Block Calculator (Brick, CMU, Mortar & Grout)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Masonry & Structural Walls",
+      "primaryStandard": "IRC Section R606 Masonry, BIA Technical Note 10 & ASTM C90/C270",
+      "url": "https://instabids.ai/us/calculators/brick-block",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wallpaper",
+      "name": "Wallpaper Roll & Pattern Repeat Calculator",
+      "title": "Wallpaper Calculator (Rolls, Repeat & Primer)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior Finishes & Painting",
+      "primaryStandard": "NIST Unit Conversions & EPA RRP Pre-1978 Wall Prep",
+      "url": "https://instabids.ai/us/calculators/wallpaper",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "egress-window",
+      "name": "Egress Window Size & Window Well Calculator",
+      "title": "Egress Window Size Calculator (IRC R310 Opening, Well & Dig CY)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Windows & Basement Safety",
+      "primaryStandard": "IRC Section R310 (Emergency Escape and Rescue Openings) & NIST",
+      "url": "https://instabids.ai/us/calculators/egress-window",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stud-framing",
+      "name": "Wall Studs & Framing",
+      "title": "Wall Stud Framing Calculator (16\" & 24\" OC Studs)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing, Carpentry & Remodeling",
+      "primaryStandard": "IRC Section R602 Wood Wall Framing & R317.1 Slab Sill Protection",
+      "url": "https://instabids.ai/us/calculators/stud-framing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "flooring-materials",
+      "name": "Flooring & Carpet Rolls",
+      "title": "Flooring Calculator (LVP, Wood, 12'/15')",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "NWFA Technical Guidelines, CRI 105 Carpet Standard & IRC R503",
+      "url": "https://instabids.ai/us/calculators/flooring-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "ac-tonnage",
+      "name": "AC Tonnage & Mini-Split",
+      "title": "AC Tonnage Calculator (Central Tons, BTU & CFM)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "ACCA Manual J & S, IECC R403.7 & ENERGY STAR Sizing Guidance",
+      "url": "https://instabids.ai/us/calculators/ac-tonnage",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "furnace-sizing",
+      "name": "Furnace BTU & AFUE Sizing",
+      "title": "Furnace Size Calculator (AFUE, Altitude & Vent)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "ACCA Manual J & S, ENERGY STAR AFUE & NFPA 54 Altitude Derate",
+      "url": "https://instabids.ai/us/calculators/furnace-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "rebar",
+      "name": "Rebar Grid & Footing Steel",
+      "title": "Rebar Calculator (Slab Grid, Footings & 40d Splices)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete, Footings & Sitework",
+      "primaryStandard": "IRC Sections R403 & R506 & ASTM A615 Bar Weights",
+      "url": "https://instabids.ai/us/calculators/rebar",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "metal-roof",
+      "name": "Metal Roof Panels & Trim",
+      "title": "Metal Roof Calculator (Panels, Cut Length & Trim)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing, Siding & Exterior",
+      "primaryStandard": "IRC Section R905.10 Metal Roof Panels & DOE/PNNL BASC",
+      "url": "https://instabids.ai/us/calculators/metal-roof",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "irrigation-water-usage",
+      "name": "Irrigation Zones & Water Flow",
+      "title": "Lawn Irrigation Calculator (Zones & GPM)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing, Drainage & Landscaping",
+      "primaryStandard": "EPA WaterSense Flow Specifications, IRC P2902 Backflow & NIST Hydraulics",
+      "url": "https://instabids.ai/us/calculators/irrigation-water-usage",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "heat-pump-sizing",
+      "name": "Heat Pump & Aux Strip Sizing",
+      "title": "Heat Pump Size Calculator (Tonnage & Aux Strip kW)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "ENERGY STAR Cold-Climate Heat Pump Criteria, ACCA Manual J/S & NEC 424",
+      "url": "https://instabids.ai/us/calculators/heat-pump-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tankless-water-heater",
+      "name": "Tankless Water Heater Sizing",
+      "title": "Tankless Water Heater Calculator (GPM & BTU)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing, Drainage & Landscaping",
+      "primaryStandard": "DOE 10 CFR 430 Appendix E, ENERGY STAR & Thermal Physics (500.4 BTU/GPM-degF)",
+      "url": "https://instabids.ai/us/calculators/tankless-water-heater",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "garage-door-sizing",
+      "name": "Garage Door Sizing & Clearance",
+      "title": "Garage Door Size Calculator (Opening & Headroom)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Framing, Carpentry & Remodeling",
+      "primaryStandard": "DASMA Technical Data Sheets & IRC R609.4 Wind-Load Specifications",
+      "url": "https://instabids.ai/us/calculators/garage-door-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "kitchen-countertop",
+      "name": "Kitchen Countertop & Backsplash",
+      "title": "Kitchen Countertop Calculator",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "Natural Stone Institute Fabrication Guidelines & NKBA Clearances",
+      "url": "https://instabids.ai/us/calculators/kitchen-countertop",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "bathroom-layout",
+      "name": "Bathroom Clearances & Layout",
+      "title": "Bathroom Clearance, Waterproofing & Vanity Calculator (IRC)",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring, Tile & Interior Finishes",
+      "primaryStandard": "IRC Section R307 Fixture Clearances, IRC M1507 Exhaust & ANSI A118.10",
+      "url": "https://instabids.ai/us/calculators/bathroom-layout",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "sewer-line-slope",
+      "name": "Sewer Line Slope & Trench",
+      "title": "Sewer Line Slope, Drop & Trench Calculator (IRC P3005)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing, Drainage & Landscaping",
+      "primaryStandard": "IRC Section P3005 Drainage Slope & Cleanouts & OSHA 29 CFR 1926 Subpart P",
+      "url": "https://instabids.ai/us/calculators/sewer-line-slope",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "attic-ventilation",
+      "name": "Attic Ventilation & NFVA",
+      "title": "Attic Ventilation Calculator (IRC R806.2 Ridge & Soffit)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Envelope",
+      "primaryStandard": "IRC Section R806.2 & R806.3",
+      "url": "https://instabids.ai/us/calculators/attic-ventilation",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "sump-pump-sizing",
+      "name": "Sump Pump Sizing",
+      "title": "Sump Pump Sizing Calculator (HP, TDH & Backup)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Drainage",
+      "primaryStandard": "IRC Section P3007 & Hazen-Williams",
+      "url": "https://instabids.ai/us/calculators/sump-pump-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "sod",
+      "name": "Sod & Topsoil Prep",
+      "title": "Sod Calculator (Pallets, Rolls, Weight & Topsoil)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Lawn, Grading & Exterior",
+      "primaryStandard": "EPA WaterSense Landscaping & IRC R401.3",
+      "url": "https://instabids.ai/us/calculators/sod",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "french-drain",
+      "name": "French Drain & Stone",
+      "title": "French Drain Calculator (#57 Stone, Pipe & Slope)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Drainage & Sitework",
+      "primaryStandard": "IRC Section R401.3 / R405.1",
+      "url": "https://instabids.ai/us/calculators/french-drain",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "soffit-fascia",
+      "name": "Soffit & Fascia",
+      "title": "Soffit & Fascia Calculator (Panels & Trim Coil)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Siding & Exterior Trim",
+      "primaryStandard": "VSI Installation Manual & NIST",
+      "url": "https://instabids.ai/us/calculators/soffit-fascia",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "mini-split-sizing",
+      "name": "Mini-Split Multi-Zone",
+      "title": "Mini-Split Size Calculator (Multi-Zone BTU & Tons)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC & Comfort",
+      "primaryStandard": "ENERGY STAR Ductless Guidance & NIST",
+      "url": "https://instabids.ai/us/calculators/mini-split-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "recessed-lighting",
+      "name": "Recessed Lighting",
+      "title": "Recessed Lighting Calculator (Grid, Lumens & Dimmer)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Lighting",
+      "primaryStandard": "IES Lighting Standards & ENERGY STAR",
+      "url": "https://instabids.ai/us/calculators/recessed-lighting",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "crown-molding-trim",
+      "name": "Crown Molding & Trim",
+      "title": "Crown Molding & Trim Calculator (Sticks & Caulk)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Interior Finish & Carpentry",
+      "primaryStandard": "NIST Linear Standards & AWMAC Millwork",
+      "url": "https://instabids.ai/us/calculators/crown-molding-trim",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stucco",
+      "name": "Stucco & Lath",
+      "title": "Stucco Calculator (Base Coat, Finish & Metal Lath)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior & Siding",
+      "primaryStandard": "PCA Stucco Resources & NIST",
+      "url": "https://instabids.ai/us/calculators/stucco",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "driveway-sealcoating",
+      "name": "Driveway Sealcoating",
+      "title": "Driveway Sealcoating Calculator (Pails & Crack Fill)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete, Paving & Site",
+      "primaryStandard": "Asphalt Institute & NIST",
+      "url": "https://instabids.ai/us/calculators/driveway-sealcoating",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "ceiling-fan-sizing",
+      "name": "Ceiling Fan Sizing",
+      "title": "Ceiling Fan Size Calculator (ENERGY STAR)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Lighting",
+      "primaryStandard": "ENERGY STAR & NIST",
+      "url": "https://instabids.ai/us/calculators/ceiling-fan-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "spray-foam-insulation",
+      "name": "Spray Foam Insulation",
+      "title": "Spray Foam Insulation Calculator",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Insulation & Envelope",
+      "primaryStandard": "SPFA & ENERGY STAR",
+      "url": "https://instabids.ai/us/calculators/spray-foam-insulation",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "crawl-space-encapsulation",
+      "name": "Crawl Space Encapsulation",
+      "title": "Crawl Space Encapsulation Calculator",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Insulation & Envelope",
+      "primaryStandard": "DOE BASC & EPA Moisture Guidance",
+      "url": "https://instabids.ai/us/calculators/crawl-space-encapsulation",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "exterior-paint",
+      "name": "Exterior House Paint",
+      "title": "Exterior House Paint Calculator (Siding & Trim)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior & Siding",
+      "primaryStandard": "MPI Coating Standards & NIST",
+      "url": "https://instabids.ai/us/calculators/exterior-paint",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "deck-stain",
+      "name": "Deck Stain",
+      "title": "Deck Stain Calculator (Boards, Railings & Coats)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Decks, Fences & Outdoor",
+      "primaryStandard": "USDA FPL Wood Finishing & NIST",
+      "url": "https://instabids.ai/us/calculators/deck-stain",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "chain-link-fence",
+      "name": "Chain Link Fence",
+      "title": "Chain Link Fence Calculator (50-Ft Rolls & Posts)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Decks, Fences & Outdoor",
+      "primaryStandard": "CLFMI Product Standards & NIST",
+      "url": "https://instabids.ai/us/calculators/chain-link-fence",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "vinyl-siding",
+      "name": "Vinyl Siding",
+      "title": "Vinyl Siding Calculator (Squares, Panels & Trim)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior & Siding",
+      "primaryStandard": "VSI Installation Manual & NIST",
+      "url": "https://instabids.ai/us/calculators/vinyl-siding",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "shower-tile",
+      "name": "Shower Tile",
+      "title": "Shower Tile Calculator (Walls, Mosaic & Membrane)",
+      "category": "Flooring & Tile",
+      "subCategory": "Interior Finishes",
+      "primaryStandard": "TCNA Guidelines & NIST",
+      "url": "https://instabids.ai/us/calculators/shower-tile",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "cabinet-paint",
+      "name": "Cabinet Paint",
+      "title": "Cabinet Paint Calculator (Primer & Enamel Quarts)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior Finishes",
+      "primaryStandard": "MPI Coating Standards & NIST",
+      "url": "https://instabids.ai/us/calculators/cabinet-paint",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "concrete-walkway",
+      "name": "Concrete Walkway",
+      "title": "Concrete Walkway Calculator (Cu Yd, Gravel & Joints)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete, Masonry & Earthwork",
+      "primaryStandard": "PCA Flatwork Guidance & NIST",
+      "url": "https://instabids.ai/us/calculators/concrete-walkway",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "landscape-lighting",
+      "name": "Landscape Lighting",
+      "title": "Landscape Lighting Calculator (12V LED & AWG)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Energy",
+      "primaryStandard": "IES Exterior Lighting & NIST",
+      "url": "https://instabids.ai/us/calculators/landscape-lighting",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "fiber-cement-siding",
+      "name": "Fiber Cement Siding",
+      "title": "Fiber Cement Siding Calculator (12-Ft Planks)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior & Siding",
+      "primaryStandard": "James Hardie Specs & NIST",
+      "url": "https://instabids.ai/us/calculators/fiber-cement-siding",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wood-fence",
+      "name": "Wood Fence",
+      "title": "Wood Fence Calculator (Pickets, 4x4 Posts & Rails)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Decks, Fences & Outdoor",
+      "primaryStandard": "AFA & USDA FPL",
+      "url": "https://instabids.ai/us/calculators/wood-fence",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stamped-concrete",
+      "name": "Stamped Concrete",
+      "title": "Stamped Concrete Calculator (Cu Yd & Hardener)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Concrete, Masonry & Earthwork",
+      "primaryStandard": "PCA Decorative Flatwork & NIST",
+      "url": "https://instabids.ai/us/calculators/stamped-concrete",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "basement-waterproofing",
+      "name": "Basement Waterproofing",
+      "title": "Basement Waterproofing Calculator (Pipe & Stone)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Insulation & Envelope",
+      "primaryStandard": "DOE BASC & NIST",
+      "url": "https://instabids.ai/us/calculators/basement-waterproofing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "flat-roof",
+      "name": "Flat & Low-Slope Roof",
+      "title": "Flat Roof Calculator (TPO/EPDM Rolls & Polyiso)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Exterior",
+      "primaryStandard": "NRCA Low-Slope Guidelines & NIST",
+      "url": "https://instabids.ai/us/calculators/flat-roof",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "fence-stain",
+      "name": "Fence Stain",
+      "title": "Fence Stain Calculator (Gallons, Pails & Cleaner)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Paint & Finishes",
+      "primaryStandard": "USDA FPL & NIST",
+      "url": "https://instabids.ai/us/calculators/fence-stain",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "roof-coating",
+      "name": "Roof Coating",
+      "title": "Roof Coating Calculator (Silicone/Acrylic Pails)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Exterior",
+      "primaryStandard": "NRCA & NIST",
+      "url": "https://instabids.ai/us/calculators/roof-coating",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "concrete-sealer",
+      "name": "Concrete Sealer",
+      "title": "Concrete Sealer Calculator (Gallons, Pails & Cleaner)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Masonry",
+      "primaryStandard": "PCA & NIST",
+      "url": "https://instabids.ai/us/calculators/concrete-sealer",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-resurfacing",
+      "name": "Pool Resurfacing",
+      "title": "Pool Resurfacing Calculator (Sq Ft & Plaster Bags)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Outdoor & Pool",
+      "primaryStandard": "PHTA & NIST",
+      "url": "https://instabids.ai/us/calculators/pool-resurfacing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tile-roof",
+      "name": "Tile Roof",
+      "title": "Tile Roof Calculator (Field Tiles, Caps & Dead Load)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Exterior",
+      "primaryStandard": "TRI Alliance & NRCA",
+      "url": "https://instabids.ai/us/calculators/tile-roof",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "ev-charger-sizing",
+      "name": "EV Charger Size",
+      "title": "EV Charger Size Calculator (Breaker Amps & AWG)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical, EV Charging & Feeders",
+      "primaryStandard": "NEC Article 625 & Table 310.16",
+      "url": "https://instabids.ai/us/calculators/ev-charger-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "septic-tank-sizing",
+      "name": "Septic Tank Size",
+      "title": "Septic Tank Size Calculator (Bedrooms & Drainfield)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Septic, Cisterns & Fuel Storage Tanks",
+      "primaryStandard": "U.S. EPA Onsite Wastewater Manual",
+      "url": "https://instabids.ai/us/calculators/septic-tank-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "duct-sizing",
+      "name": "HVAC Duct Size",
+      "title": "HVAC Duct Size Calculator (CFM & Static Loss)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "ACCA Manual D & ASHRAE Fundamentals",
+      "url": "https://instabids.ai/us/calculators/duct-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "basement-finishing-materials",
+      "name": "Basement Finishing",
+      "title": "Basement Finishing Calculator (Studs & Drywall)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing, Carpentry & Remodeling",
+      "primaryStandard": "IRC R305, R310 & R702 / DOE BASC",
+      "url": "https://instabids.ai/us/calculators/basement-finishing-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "load-bearing-beam-sizing",
+      "name": "Load-Bearing Beam",
+      "title": "Load-Bearing Beam Calculator (Span & LVL Plies)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Structural Framing & Carpentry",
+      "primaryStandard": "AWC NDS & IRC Table R602.7",
+      "url": "https://instabids.ai/us/calculators/load-bearing-beam-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "kitchen-remodel-layout",
+      "name": "Kitchen Layout",
+      "title": "Kitchen Layout Calculator (NKBA Aisles & Circuits)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen, Bath & Cabinetry",
+      "primaryStandard": "NKBA Planning Guidelines & NEC 210.52",
+      "url": "https://instabids.ai/us/calculators/kitchen-remodel-layout",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "adu-floor-plan-sizing",
+      "name": "ADU Floor Plan",
+      "title": "ADU Floor Plan Calculator (Sq Ft, Amps & HVAC)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing, Carpentry & Remodeling",
+      "primaryStandard": "IRC R304/R310, IPC Table 709.1 & NEC 220.82",
+      "url": "https://instabids.ai/us/calculators/adu-floor-plan-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "air-sealing-weatherstripping",
+      "name": "Air Sealing",
+      "title": "Air Sealing Calculator (Weatherstripping & Caulk)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Insulation & Weatherization",
+      "primaryStandard": "U.S. DOE Energy Saver & 2021 IECC R402.4",
+      "url": "https://instabids.ai/us/calculators/air-sealing-weatherstripping",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "dryer-vent-duct-length",
+      "name": "Dryer Vent Length",
+      "title": "Dryer Vent Length Calculator (IRC M1502 Max Run & Elbow Deductions)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Ductwork",
+      "primaryStandard": "IRC Section M1502.4.5.1",
+      "url": "https://instabids.ai/us/calculators/dryer-vent-duct-length",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pond-volume-liner",
+      "name": "Pond Volume & Liner",
+      "title": "Pond Volume & Liner Calculator (45-Mil EPDM & GPH)",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Landscaping & Grounds",
+      "primaryStandard": "NIST Volume Conversion & 45-Mil EPDM Spec",
+      "url": "https://instabids.ai/us/calculators/pond-volume-liner",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "sliding-glass-door-sizing",
+      "name": "Sliding Glass Door",
+      "title": "Sliding Glass Door Calculator (Openings & Header)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Windows & Basement Safety",
+      "primaryStandard": "IRC R308 / R609 & NFRC Fenestration",
+      "url": "https://instabids.ai/us/calculators/sliding-glass-door-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "exterior-door-rough-opening",
+      "name": "Exterior Door Size",
+      "title": "Exterior Door Size Calculator (Rough Opening & Jamb)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Accessibility, Framing & Exterior Entry",
+      "primaryStandard": "IRC Section R311.2 Egress Door",
+      "url": "https://instabids.ai/us/calculators/exterior-door-rough-opening",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "interior-door-rough-opening",
+      "name": "Interior Door Size",
+      "title": "Interior Door Size Calculator (Openings & Casing)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Interior Finish & Carpentry",
+      "primaryStandard": "WDMA I.S.1A & IRC Framing",
+      "url": "https://instabids.ai/us/calculators/interior-door-rough-opening",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "plantation-shutter-sizing",
+      "name": "Plantation Shutters",
+      "title": "Plantation Shutter Calculator (Louvers & Panels)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Windows & Basement Safety",
+      "primaryStandard": "ANSI/WCMA A100.1 & NIST Geometry",
+      "url": "https://instabids.ai/us/calculators/plantation-shutter-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "window-blinds-curtain-sizing",
+      "name": "Curtain & Blinds",
+      "title": "Curtain & Blinds Calculator (Rod Width & Fullness)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Interior Finishes",
+      "primaryStandard": "NIST Handbook 44 & ANSI/WCMA A100.1",
+      "url": "https://instabids.ai/us/calculators/window-blinds-curtain-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "popcorn-ceiling-removal-skim",
+      "name": "Popcorn Ceiling",
+      "title": "Popcorn Ceiling Calculator (Sq Ft, Skim Compound, Primer & RRP)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior Walls & Ceilings",
+      "primaryStandard": "U.S. EPA RRP & Gypsum Association GA-216",
+      "url": "https://instabids.ai/us/calculators/popcorn-ceiling-removal-skim",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tuckpointing-mortar",
+      "name": "Tuckpointing Mortar",
+      "title": "Tuckpointing Mortar Calculator (Type N/O/S & Sand)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Masonry",
+      "primaryStandard": "BIA Technical Note 7F & ASTM C270",
+      "url": "https://instabids.ai/us/calculators/tuckpointing-mortar",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "drywall-patch-repair",
+      "name": "Drywall Repair",
+      "title": "Drywall Repair Calculator (Panels, Tape & Compound)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior Walls & Ceilings",
+      "primaryStandard": "Gypsum Association GA-216 & IRC R302.6",
+      "url": "https://instabids.ai/us/calculators/drywall-patch-repair",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "concrete-driveway-replacement",
+      "name": "Concrete Driveway",
+      "title": "Concrete Driveway Calculator (4-In/6-In & Rebar)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Driveways & Paving",
+      "primaryStandard": "ACI 332 & Portland Cement Association (PCA)",
+      "url": "https://instabids.ai/us/calculators/concrete-driveway-replacement",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "hardscape-fire-pit-patio",
+      "name": "Fire Pit Patio",
+      "title": "Fire Pit Patio Calculator (Clearance & Blocks)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Hardscaping, Patios & Drainage",
+      "primaryStandard": "CMHA/ICPI Tech Spec & NFPA Clearance",
+      "url": "https://instabids.ai/us/calculators/hardscape-fire-pit-patio",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "bathroom-remodel-cost",
+      "name": "Bathroom Remodel Cost",
+      "title": "Bathroom Remodel Cost Calculator — Tile & Scope",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "IRC R307 / R702.4, ASHRAE 62.2 & NEC 210.11(C)(3)",
+      "url": "https://instabids.ai/us/calculators/bathroom-remodel-cost",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "roof-replacement-cost",
+      "name": "Roof Replacement Cost",
+      "title": "Roof Replacement Cost Calculator — Squares & Tear-Off",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Envelope",
+      "primaryStandard": "IRC R905 / R908 & NRCA Pitch Geometry",
+      "url": "https://instabids.ai/us/calculators/roof-replacement-cost",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "hvac-replacement-cost",
+      "name": "HVAC Replacement Cost",
+      "title": "HVAC Replacement Cost Calculator — Tons & Airflow",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "Mechanical & HVAC",
+      "primaryStandard": "DOE Regional SEER2 & ACCA Manual J / S / D",
+      "url": "https://instabids.ai/us/calculators/hvac-replacement-cost",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "roof-square-footage",
+      "name": "Roof Square Footage",
+      "title": "Roof Square Footage Calculator — Pitch & Squares",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Envelope",
+      "primaryStandard": "NIST Area Geometry & IRC R905",
+      "url": "https://instabids.ai/us/calculators/roof-square-footage",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "home-maintenance-checklist",
+      "name": "Home Maintenance Checklist",
+      "title": "Home Maintenance Checklist — Seasonal Task Plan",
+      "category": "General Construction & Math",
+      "subCategory": "Preventive Maintenance & Envelope",
+      "primaryStandard": "ENERGY STAR HVAC Care, NFPA 72 & DOE BASC",
+      "url": "https://instabids.ai/us/calculators/home-maintenance-checklist",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "rainwater-cistern-catchment",
+      "name": "Rainwater Cistern & Catchment",
+      "title": "Rainwater Cistern Calculator — Roof Yield & Tank",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing, Drainage & Landscaping",
+      "primaryStandard": "TWDB Rainwater Harvesting Manual & NIST Liquid Gallon Conversion (144/231)",
+      "url": "https://instabids.ai/us/calculators/rainwater-cistern-catchment",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "topsoil-compost-fill",
+      "name": "Topsoil & Compost Fill",
+      "title": "Topsoil & Compost Calculator — Cubic Yards & Bags",
+      "category": "Landscaping, Grading & Drainage",
+      "subCategory": "Landscaping & Grounds",
+      "primaryStandard": "NIST Handbook 44 (27 cu ft/cu yd) & USDA NRCS Bulk Soil Planning",
+      "url": "https://instabids.ai/us/calculators/topsoil-compost-fill",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pergola-rafter-lumber",
+      "name": "Pergola Rafter & Lumber",
+      "title": "Pergola Lumber Calculator — Posts, Beams & Rafters",
+      "category": "Roofing & Exterior",
+      "subCategory": "Outdoor Structures",
+      "primaryStandard": "AWC NDS Wood Construction, NIST PS 20 & IRC R507 Exterior Framing",
+      "url": "https://instabids.ai/us/calculators/pergola-rafter-lumber",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "raised-garden-bed-lumber",
+      "name": "Raised Garden Bed Lumber & Soil",
+      "title": "Raised Garden Bed Calculator — Lumber & Soil Fill",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Landscaping & Grounds",
+      "primaryStandard": "NIST PS 20 Surfaced Lumber Dimensions & NIST HB 44 (27 cu ft/cu yd)",
+      "url": "https://instabids.ai/us/calculators/raised-garden-bed-lumber",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wainscoting-board-and-batten",
+      "name": "Board & Batten Wainscoting",
+      "title": "Board & Batten Calculator — Battens, Rails & Trim",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Interior Finish & Carpentry",
+      "primaryStandard": "NIST PS 20 Surfaced Trim Dimensions & Finish Carpentry Equal-Bay Geometry",
+      "url": "https://instabids.ai/us/calculators/wainscoting-board-and-batten",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "conduit-fill-sizing",
+      "name": "Conduit Fill & Raceway Sizing",
+      "title": "Conduit Fill Calculator — Fill Ratio & Trade Size",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Electrification",
+      "primaryStandard": "Circular Raceway Fill Geometry (53%/31%/40%) & NIST Unit Dimensions",
+      "url": "https://instabids.ai/us/calculators/conduit-fill-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wire-gauge-sizing",
+      "name": "Wire Gauge & Conductor Sizing",
+      "title": "Wire Gauge Calculator — AWG Size, Amps & Distance",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical, EV Charging & Feeders",
+      "primaryStandard": "Ohm's Law Resistivity Physics (2*L*I*R/1000) & 125% Continuous-Load Sizing",
+      "url": "https://instabids.ai/us/calculators/wire-gauge-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "subfloor-plywood-sheathing",
+      "name": "Subfloor & Plywood Sheathing",
+      "title": "Subfloor Plywood Calculator — 4x8 Sheets & Glue",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Structural Framing & Carpentry",
+      "primaryStandard": "NIST PS 1/PS 2 Structural Panels & APA 4x8 (32 sq ft) Fastening Schedule",
+      "url": "https://instabids.ai/us/calculators/subfloor-plywood-sheathing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "baseboard-casing-trim",
+      "name": "Baseboard & Door/Window Casing Trim",
+      "title": "Baseboard & Trim Calculator — Boards & Casing",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Interior Finish & Carpentry",
+      "primaryStandard": "NIST PS 20 Molding Stock Lengths & Finish Carpentry Trim Takeoffs",
+      "url": "https://instabids.ai/us/calculators/baseboard-casing-trim",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "range-hood-cfm-sizing",
+      "name": "Range Hood CFM & Duct Sizing",
+      "title": "Range Hood CFM Calculator — Duct & Make-Up Air",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC, Ventilation & Air Quality",
+      "primaryStandard": "HVI 911 Kitchen Exhaust Sizing & IRC M1503.6 Make-Up Air Threshold",
+      "url": "https://instabids.ai/us/calculators/range-hood-cfm-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "drop-ceiling-grid-tiles",
+      "name": "Drop Ceiling Grid & Acoustic Tiles",
+      "title": "Drop Ceiling Calculator — 2x2/2x4 Grid & Tiles",
+      "category": "Flooring & Tile",
+      "subCategory": "Interior Finish & Basements",
+      "primaryStandard": "ASTM C635 Suspended Ceiling Grid Geometry & NIST Area Conversions",
+      "url": "https://instabids.ai/us/calculators/drop-ceiling-grid-tiles",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stone-veneer-mortar",
+      "name": "Stone Veneer & Type S Mortar",
+      "title": "Stone Veneer Calculator — Flat, Corners & Mortar",
+      "category": "Roofing & Exterior",
+      "subCategory": "Masonry, Siding & Exterior Cladding",
+      "primaryStandard": "ASTM C1780 Adhered Stone Veneer & ASTM C270 Type S Mortar Coverage",
+      "url": "https://instabids.ai/us/calculators/stone-veneer-mortar",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "dumpster-size-volume",
+      "name": "Dumpster Size & Cubic Yard Volume",
+      "title": "Dumpster Size Calculator — Yards & Weight",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Masonry",
+      "primaryStandard": "NIST Handbook 44 Cubic Yards & ANSI Z245.30 Container Sizing",
+      "url": "https://instabids.ai/us/calculators/dumpster-size-volume",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "screen-enclosure-mesh",
+      "name": "Screen Porch & Patio Enclosure Mesh",
+      "title": "Screen Porch Enclosure Calculator — Mesh",
+      "category": "Roofing & Exterior",
+      "subCategory": "Decks, Fences & Outdoor",
+      "primaryStandard": "ASTM D3656 Insect Screen Mesh & Spline Takeoffs",
+      "url": "https://instabids.ai/us/calculators/screen-enclosure-mesh",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "kitchen-island-clearance",
+      "name": "Kitchen Island Size & Clearances",
+      "title": "Kitchen Island Size Calculator — NKBA Aisles",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "NKBA Kitchen Planning Guidelines & Aisle Clearances",
+      "url": "https://instabids.ai/us/calculators/kitchen-island-clearance",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "vinyl-plank-flooring-materials",
+      "name": "LVP & Vinyl Plank Flooring",
+      "title": "Vinyl Plank Flooring Calculator — LVP Boxes",
+      "category": "Flooring & Tile",
+      "subCategory": "Flooring & Tile",
+      "primaryStandard": "ASTM F1700 Resilient Vinyl Plank & RFCI Guidelines",
+      "url": "https://instabids.ai/us/calculators/vinyl-plank-flooring-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "tv-mount-height-distance",
+      "name": "TV Mount Height & Viewing Distance",
+      "title": "TV Mount Height Calculator — Viewing Distance",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Solar",
+      "primaryStandard": "SMPTE EG 18 Viewing Angle & Ergonomic Mount Geometry",
+      "url": "https://instabids.ai/us/calculators/tv-mount-height-distance",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "garage-door-opener-hp-sizing",
+      "name": "Garage Door Opener HP & Rail Sizing",
+      "title": "Garage Door Opener Sizing Calculator — HP",
+      "category": "Roofing & Exterior",
+      "subCategory": "Structures & Framing",
+      "primaryStandard": "DASMA / UL 325 Opener Horsepower & Rail Sizing",
+      "url": "https://instabids.ai/us/calculators/garage-door-opener-hp-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "toilet-rough-in-clearance",
+      "name": "Toilet Rough-In & IRC Clearances",
+      "title": "Toilet Rough-In Size Calculator — IRC Rules",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "IRC P2705.1 Toilet Rough-In & Clearances",
+      "url": "https://instabids.ai/us/calculators/toilet-rough-in-clearance",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "mirror-vanity-sizing",
+      "name": "Vanity Mirror & Sconce Sizing",
+      "title": "Vanity Mirror Size Calculator — NKBA Sconces",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "NKBA Bathroom Mirror & Sconce Guidelines",
+      "url": "https://instabids.ai/us/calculators/mirror-vanity-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "garbage-disposal-hp-sizing",
+      "name": "Garbage Disposal Size",
+      "title": "Garbage Disposal Size Calculator (HP & Circuit)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "ASSE 1008 & NEC 210.23",
+      "url": "https://instabids.ai/us/calculators/garbage-disposal-hp-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "grab-bar-height-placement",
+      "name": "Grab Bar Height",
+      "title": "Grab Bar Height Calculator (ADA Placement & Studs)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "2010 ADA Standards 604 / 609",
+      "url": "https://instabids.ai/us/calculators/grab-bar-height-placement",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "walk-in-tub-sizing",
+      "name": "Walk-In Tub Size",
+      "title": "Walk-In Tub Size Calculator (Gallons & Drain)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "IAPMO IGC 154 & NEC 680.71",
+      "url": "https://instabids.ai/us/calculators/walk-in-tub-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stair-lift-rail-sizing",
+      "name": "Stair Lift Rail",
+      "title": "Stair Lift Rail Calculator (Length & Pitch)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Interior & Accessibility",
+      "primaryStandard": "ASME A18.1 & IRC R311",
+      "url": "https://instabids.ai/us/calculators/stair-lift-rail-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "whole-house-surge-protector-sizing",
+      "name": "Whole-House Surge Protector",
+      "title": "Surge Protector Size Calculator (UL 1449 & NEC)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Solar",
+      "primaryStandard": "UL 1449 & NEC 230.67",
+      "url": "https://instabids.ai/us/calculators/whole-house-surge-protector-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "gfci-afci-breaker-outlet-sizing",
+      "name": "GFCI & AFCI Breakers",
+      "title": "GFCI & AFCI Breaker Calculator (NEC 210.8 / 210.12)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Solar",
+      "primaryStandard": "NEC 210.8 & NEC 210.12",
+      "url": "https://instabids.ai/us/calculators/gfci-afci-breaker-outlet-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "automatic-driveway-gate-sizing",
+      "name": "Automatic Driveway Gate",
+      "title": "Automatic Gate Size Calculator (UL 325 & Posts)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Decks, Fences & Outdoor",
+      "primaryStandard": "UL 325 & ASTM F2200",
+      "url": "https://instabids.ai/us/calculators/automatic-driveway-gate-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "chimney-cricket-saddle-sizing",
+      "name": "Chimney Cricket Framing",
+      "title": "Chimney Cricket Size Calculator (IRC R1003.20)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Exterior",
+      "primaryStandard": "IRC R1003.20 & NRCA",
+      "url": "https://instabids.ai/us/calculators/chimney-cricket-saddle-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "home-theater-screen-sizing",
+      "name": "Home Theater Screen Size",
+      "title": "Home Theater Screen Calculator (SMPTE & THX)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Interior & Audio-Visual",
+      "primaryStandard": "SMPTE EG 18 & THX Viewing Angles",
+      "url": "https://instabids.ai/us/calculators/home-theater-screen-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "garage-door-spring-sizing",
+      "name": "Garage Door Spring Size",
+      "title": "Garage Door Spring Calculator (DASMA Sizing)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Exterior & Garage",
+      "primaryStandard": "DASMA Torsion Spring Sizing",
+      "url": "https://instabids.ai/us/calculators/garage-door-spring-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "holiday-lighting-length-sizing",
+      "name": "Holiday Lighting Length",
+      "title": "Holiday Lighting Calculator (UL 588 & NEC)",
+      "category": "Electrical, Solar & Backup Power",
+      "subCategory": "Electrical & Solar",
+      "primaryStandard": "UL 588 & NEC 210.20 Continuous Load",
+      "url": "https://instabids.ai/us/calculators/holiday-lighting-length-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "dishwasher-rough-in-sizing",
+      "name": "Dishwasher Rough-In Size",
+      "title": "Dishwasher Rough-In Calculator (IPC & NEC)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "IPC 802 Drain & NEC 210.8 GFCI",
+      "url": "https://instabids.ai/us/calculators/dishwasher-rough-in-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "cabinet-refacing-materials",
+      "name": "Cabinet Refacing Materials",
+      "title": "Cabinet Refacing Calculator (KCMA Sizing)",
+      "category": "Interior, Paint & Drywall",
+      "subCategory": "Kitchen & Bath",
+      "primaryStandard": "KCMA Cabinet Refacing Standards",
+      "url": "https://instabids.ai/us/calculators/cabinet-refacing-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wood-cedar-siding-materials",
+      "name": "Cedar Siding Materials",
+      "title": "Cedar Siding Calculator (WRCLA & IRC)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Siding & Exterior",
+      "primaryStandard": "WRCLA Cedar & IRC R703.3 Siding",
+      "url": "https://instabids.ai/us/calculators/wood-cedar-siding-materials",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "foundation-crack-injection-sizing",
+      "name": "Foundation Crack Injection",
+      "title": "Foundation Crack Repair Calculator (ACI 224R)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Foundation",
+      "primaryStandard": "ACI 224R Concrete Crack Injection",
+      "url": "https://instabids.ai/us/calculators/foundation-crack-injection-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "crawlspace-jack-post-sizing",
+      "name": "Crawlspace Jack Post Size",
+      "title": "Crawlspace Jack Post Calculator (IRC R502)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Concrete & Foundation",
+      "primaryStandard": "IRC R502 Girder & Footing Sizing",
+      "url": "https://instabids.ai/us/calculators/crawlspace-jack-post-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "seismic-retrofit-bolt-sizing",
+      "name": "Seismic Retrofit Bolt & Bracing",
+      "title": "Seismic Retrofit Bolt Calculator (FEMA P-1100)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Foundation",
+      "primaryStandard": "IRC R403.1.6 & FEMA P-1100 Seismic Bracing",
+      "url": "https://instabids.ai/us/calculators/seismic-retrofit-bolt-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "pool-removal-fill-volume",
+      "name": "Pool Removal Fill Volume",
+      "title": "Pool Removal Fill Calculator (ASTM D1557)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Pool & Spa",
+      "primaryStandard": "IRC R401.3 & ASTM D1557 Engineered Fill",
+      "url": "https://instabids.ai/us/calculators/pool-removal-fill-volume",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "storm-door-rough-opening-sizing",
+      "name": "Storm Door Opening Sizing",
+      "title": "Storm Door Sizing Calculator (IRC R311)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Windows & Doors",
+      "primaryStandard": "IRC R311 & WDMA Storm Door Clearances",
+      "url": "https://instabids.ai/us/calculators/storm-door-rough-opening-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "water-damage-drying-cfm-sizing",
+      "name": "Water Damage Drying Sizing",
+      "title": "Water Damage Drying Calculator (IICRC S500)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC & Mechanical",
+      "primaryStandard": "ANSI/IICRC S500 & ASHRAE Psychrometric Drying",
+      "url": "https://instabids.ai/us/calculators/water-damage-drying-cfm-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "home-elevator-shaft-sizing",
+      "name": "Home Elevator Shaft & Pit",
+      "title": "Home Elevator Shaft Calculator (ASME A17.1)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing & Additions",
+      "primaryStandard": "ASME A17.1 Sec. 5.3 & IRC R321",
+      "url": "https://instabids.ai/us/calculators/home-elevator-shaft-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "oil-tank-removal-fill-sizing",
+      "name": "Oil Tank Removal & Fill",
+      "title": "Oil Tank Removal & Fill Calculator (NFPA 31)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC & Heating",
+      "primaryStandard": "NFPA 31 & EPA 40 CFR 280 Closure Guidance",
+      "url": "https://instabids.ai/us/calculators/oil-tank-removal-fill-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "garage-addition-framing-sizing",
+      "name": "Garage Addition Framing",
+      "title": "Garage Addition Framing Calculator (IRC R309)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing & Additions",
+      "primaryStandard": "IRC R309, R302.6 & R602",
+      "url": "https://instabids.ai/us/calculators/garage-addition-framing-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "room-addition-framing-sizing",
+      "name": "Room Addition & Bump-Out",
+      "title": "Room Addition Framing Calculator (IRC R502)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Framing & Additions",
+      "primaryStandard": "IRC R502 & R602",
+      "url": "https://instabids.ai/us/calculators/room-addition-framing-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "seawall-bulkhead-material-sizing",
+      "name": "Seawall & Bulkhead Materials",
+      "title": "Seawall & Bulkhead Calculator (USACE)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Foundation",
+      "primaryStandard": "USACE EM 1110 / ASCE 7",
+      "url": "https://instabids.ai/us/calculators/seawall-bulkhead-material-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "wildfire-defensible-space-sizing",
+      "name": "Wildfire Defensible Space",
+      "title": "Wildfire Defensible Space Calculator (NFPA 1144)",
+      "category": "Pools, Spas & Outdoor",
+      "subCategory": "Decks, Fences & Yard",
+      "primaryStandard": "NFPA 1144 / PRC 4291",
+      "url": "https://instabids.ai/us/calculators/wildfire-defensible-space-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "land-clearing-brush-volume-sizing",
+      "name": "Land Clearing & Brush Volume",
+      "title": "Land Clearing & Brush Calculator (NRCS)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Decks, Fences & Yard",
+      "primaryStandard": "USDA NRCS / ISA",
+      "url": "https://instabids.ai/us/calculators/land-clearing-brush-volume-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "attic-insulation-removal-bag-sizing",
+      "name": "Attic Insulation Removal",
+      "title": "Attic Insulation Removal Calculator (IECC R402)",
+      "category": "Roofing & Exterior",
+      "subCategory": "Roofing & Insulation",
+      "primaryStandard": "IECC R402 / NAIMA",
+      "url": "https://instabids.ai/us/calculators/attic-insulation-removal-bag-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "trenchless-sewer-lining-sizing",
+      "name": "Trenchless Sewer Lining",
+      "title": "Trenchless Sewer Lining Calculator (ASTM F1216)",
+      "category": "Plumbing & Water Systems",
+      "subCategory": "Plumbing & Water",
+      "primaryStandard": "ASTM F1216 / IPC 702",
+      "url": "https://instabids.ai/us/calculators/trenchless-sewer-lining-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "mold-remediation-containment-sizing",
+      "name": "Mold Remediation Sizing",
+      "title": "Mold Remediation Sizing Calculator (IICRC S520)",
+      "category": "HVAC, Ventilation & Insulation",
+      "subCategory": "HVAC & Air Quality",
+      "primaryStandard": "ANSI/IICRC S520 / EPA",
+      "url": "https://instabids.ai/us/calculators/mold-remediation-containment-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "house-demolition-debris-sizing",
+      "name": "House Demolition Debris",
+      "title": "House Demolition Debris Calculator (EPA C&D)",
+      "category": "Concrete, Masonry & Paving",
+      "subCategory": "Concrete & Sitework",
+      "primaryStandard": "EPA C&D / OSHA 1926",
+      "url": "https://instabids.ai/us/calculators/house-demolition-debris-sizing",
+      "shadcnItem": ""
+    },
+    {
+      "slug": "stump-grinding-mulch-volume-sizing",
+      "name": "Stump Grinding Volume",
+      "title": "Stump Grinding Volume Calculator (ISA / Z133)",
+      "category": "Decks, Fences & Carpentry",
+      "subCategory": "Decks, Fences & Yard",
+      "primaryStandard": "ISA / ANSI Z133",
+      "url": "https://instabids.ai/us/calculators/stump-grinding-mulch-volume-sizing",
+      "shadcnItem": ""
+    }
+  ]
+}
