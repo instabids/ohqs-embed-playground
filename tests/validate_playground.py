@@ -36,6 +36,10 @@ def main() -> int:
     for x in items:
         assert x["embedUrl"].startswith("https://instabids.ai/us/embed/"), f"Bad embedUrl: {x['embedUrl']}"
         assert x["canonicalUrl"].startswith("https://instabids.ai/us/"), f"Bad canonicalUrl: {x['canonicalUrl']}"
+        assert "/us/local-energy-data" not in x["canonicalUrl"], f"Retired G-7 URL in canonicalUrl: {x['canonicalUrl']}"
+        assert "/us/glossary/" not in x["canonicalUrl"], f"Consolidating glossary URL in canonicalUrl: {x['canonicalUrl']}"
+        if x["slug"] == "home-energy-rate-and-climate-zone-lookup":
+            assert x["canonicalUrl"] == "https://instabids.ai/us/calculators/btu-hvac-sizing"
         if x.get("shadcnItem"):
             assert x["shadcnItem"] in shadcn_names, f"Broken shadcnItem ref {x['shadcnItem']} on {x['slug']}"
             linked_shadcn.add(x["shadcnItem"])
